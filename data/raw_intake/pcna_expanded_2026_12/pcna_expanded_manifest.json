@@ -1,0 +1,3464 @@
+{
+  "created_at": "2026-12-13T15:01:01.689173+00:00",
+  "purpose": "expanded PCNA structure survey for GNN re-scoring",
+  "scoring_status": "NOT_SCORED -- discovery and fetch only",
+  "tiers": {
+    "tier1_human": {
+      "query_payload": {
+        "query": {
+          "type": "terminal",
+          "service": "text",
+          "parameters": {
+            "attribute": "rcsb_polymer_entity_container_identifiers.reference_sequence_identifiers.database_accession",
+            "operator": "exact_match",
+            "value": "P12004"
+          }
+        },
+        "return_type": "entry",
+        "request_options": {
+          "paginate": {
+            "start": 0,
+            "rows": 2000
+          },
+          "results_content_type": [
+            "experimental"
+          ]
+        }
+      },
+      "total_count": 104,
+      "queried_at": "2026-12-13T15:01:01.907441+00:00",
+      "n_ids": 104,
+      "ids": [
+        "1AXC",
+        "1U76",
+        "1U7B",
+        "1UL1",
+        "1VYJ",
+        "1VYM",
+        "1W60",
+        "2ZVK",
+        "2ZVL",
+        "2ZVM",
+        "3JA9",
+        "3P87",
+        "3TBL",
+        "3VKX",
+        "3WGW",
+        "4D2G",
+        "4RJF",
+        "4ZTD",
+        "5E0T",
+        "5E0U",
+        "5E0V",
+        "5IY4",
+        "5MAV",
+        "5MLO",
+        "5MLW",
+        "5MOM",
+        "5YCO",
+        "5YD8",
+        "6CBI",
+        "6EHT",
+        "6FCM",
+        "6FCN",
+        "6GIS",
+        "6GWS",
+        "6HVO",
+        "6K3A",
+        "6QC0",
+        "6QCG",
+        "6S1M",
+        "6S1N",
+        "6S1O",
+        "6TNY",
+        "6TNZ",
+        "6VVO",
+        "7EFA",
+        "7KQ0",
+        "7KQ1",
+        "7M5L",
+        "7M5M",
+        "7M5N",
+        "7NV0",
+        "7NV1",
+        "7QNZ",
+        "7QO1",
+        "8B8T",
+        "8COB",
+        "8E84",
+        "8F5Q",
+        "8GCJ",
+        "8GL9",
+        "8GLA",
+        "8UI7",
+        "8UI8",
+        "8UI9",
+        "8UII",
+        "8UMT",
+        "8UMU",
+        "8UMV",
+        "8UMW",
+        "8UMY",
+        "8UN0",
+        "8YJH",
+        "8YJL",
+        "8YJQ",
+        "8YJR",
+        "8YJS",
+        "8YJU",
+        "8YJV",
+        "8YJW",
+        "8YJZ",
+        "8ZWO",
+        "9B8S",
+        "9B8T",
+        "9CG4",
+        "9CHM",
+        "9CL7",
+        "9CMA",
+        "9EOA",
+        "9F6D",
+        "9F6E",
+        "9F6F",
+        "9GY0",
+        "9IIN",
+        "9N3L",
+        "9NE6",
+        "9NE7",
+        "9NE8",
+        "9NE9",
+        "9NEA",
+        "9O6R",
+        "9SRI",
+        "9T03",
+        "9UIQ",
+        "9VGW"
+      ]
+    }
+  },
+  "structures": {
+    "1AXC": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:01.907441+00:00",
+      "flag": "NOT_APO",
+      "flag_note": "PCNA-p21 peptide complex; not apo. True apo reference is 1W60",
+      "title": "HUMAN PCNA",
+      "method": "X-ray",
+      "resolution_angstrom": 2.6,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "1998-01-28T00:00:00.000+00:00",
+      "source_format": "cached",
+      "raw_path": "data\\raw\\1AXC.pdb",
+      "raw_sha256": "acc5259a2b875babc5c76f22144eab959ecd71df313cffe3a831a614446e4d9b",
+      "clean_path": "data\\processed\\1AXC_clean.pdb",
+      "n_residues": 804,
+      "chain_sizes": {
+        "A": 249,
+        "B": 18,
+        "C": 248,
+        "D": 18,
+        "E": 253,
+        "F": 18
+      },
+      "pcna_length_chains": [
+        "A",
+        "C",
+        "E"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "1U76": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:03.657780+00:00",
+      "title": "Crystal structure of hPCNA bound to residues 452-466 of the DNA polymerase-delta-p66 subunit",
+      "method": "X-ray",
+      "resolution_angstrom": 2.6,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2004-12-14T00:00:00.000+00:00",
+      "source_format": "cached",
+      "raw_path": "data\\raw\\1U76.pdb",
+      "raw_sha256": "62ad9404fbf9f478a62567e816ec471b25d4cb8b2d73e86f9397cfb3c55a669e",
+      "clean_path": "data\\processed\\1U76_clean.pdb",
+      "n_residues": 795,
+      "chain_sizes": {
+        "A": 253,
+        "B": 12,
+        "C": 251,
+        "D": 13,
+        "E": 253,
+        "F": 13
+      },
+      "pcna_length_chains": [
+        "A",
+        "C",
+        "E"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "1U7B": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:04.852306+00:00",
+      "title": "Crystal structure of hPCNA bound to residues 331-350 of the flap endonuclease-1 (FEN1)",
+      "method": "X-ray",
+      "resolution_angstrom": 1.88,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2004-12-14T00:00:00.000+00:00",
+      "source_format": "cached",
+      "raw_path": "data\\raw\\1U7B.pdb",
+      "raw_sha256": "f6bd82c1f7f85d5534ed932b8bb1a894d9d59b327dc2dd7e1a7dd87182acdfb2",
+      "clean_path": "data\\processed\\1U7B_clean.pdb",
+      "n_residues": 264,
+      "chain_sizes": {
+        "A": 251,
+        "B": 13
+      },
+      "pcna_length_chains": [
+        "A"
+      ],
+      "n_pcna_length_chains": 1,
+      "assembly_warning": "single PCNA chain in the deposited file: a two-subunit interface pocket such as the AOH1996 site cannot exist here"
+    },
+    "1UL1": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:05.326009+00:00",
+      "title": "Crystal structure of the human FEN1-PCNA complex",
+      "method": "X-ray",
+      "resolution_angstrom": 2.9,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "3"
+      ],
+      "release_date": "2005-03-01T00:00:00.000+00:00",
+      "source_format": "cached",
+      "raw_path": "data\\raw\\1UL1.pdb",
+      "raw_sha256": "e6a57a9bfdf59c0f49d4e8f8e3b21828c9a94ab060e6b02ac825831d1dba3d18",
+      "clean_path": "data\\processed\\1UL1_clean.pdb",
+      "n_residues": 1743,
+      "chain_sizes": {
+        "X": 313,
+        "Y": 312,
+        "Z": 349,
+        "A": 256,
+        "B": 258,
+        "C": 255
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "1VYJ": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:07.664812+00:00",
+      "title": "Structural and biochemical studies of human PCNA complexes provide the basis for association with CDK/cyclin and rationale for inhibitor design",
+      "method": "X-ray",
+      "resolution_angstrom": 2.8,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2005-01-13T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\1VYJ.pdb",
+      "raw_sha256": "b49aec8eabc2e4a21da7f518e18181104ceeb1fc3c62c89dd483b7b662ce3dd2",
+      "clean_path": "data\\processed\\1VYJ_clean.pdb",
+      "n_residues": 1641,
+      "chain_sizes": {
+        "A": 257,
+        "B": 16,
+        "C": 257,
+        "D": 16,
+        "E": 257,
+        "F": 16,
+        "G": 260,
+        "H": 16,
+        "I": 257,
+        "J": 16,
+        "K": 257,
+        "L": 16
+      },
+      "pcna_length_chains": [
+        "A",
+        "C",
+        "E",
+        "G",
+        "I",
+        "K"
+      ],
+      "n_pcna_length_chains": 6,
+      "assembly_warning": null
+    },
+    "1VYM": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:10.517474+00:00",
+      "title": "NATIVE HUMAN PCNA",
+      "method": "X-ray",
+      "resolution_angstrom": 2.3,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2005-01-13T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\1VYM.pdb",
+      "raw_sha256": "f575ac8ca3f3787e115fede22cec890ded4f8f0e4ae145a53d1f3665924402d4",
+      "clean_path": "data\\processed\\1VYM_clean.pdb",
+      "n_residues": 765,
+      "chain_sizes": {
+        "A": 255,
+        "B": 255,
+        "C": 255
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "1W60": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:11.945551+00:00",
+      "flag": "APO_REFERENCE",
+      "flag_note": "native human PCNA; the project's apo reference",
+      "title": "NATIVE HUMAN PCNA",
+      "method": "X-ray",
+      "resolution_angstrom": 3.15,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2005-01-13T00:00:00.000+00:00",
+      "source_format": "cached",
+      "raw_path": "data\\raw\\1W60.pdb",
+      "raw_sha256": "3e1f1f0d22a893da67e36042aff4e2ab4b9da267f40fe1a22f7b8be2a32d5e5c",
+      "clean_path": "data\\processed\\1W60_clean.pdb",
+      "n_residues": 510,
+      "chain_sizes": {
+        "A": 255,
+        "B": 255
+      },
+      "pcna_length_chains": [
+        "A",
+        "B"
+      ],
+      "n_pcna_length_chains": 2,
+      "assembly_warning": "two PCNA chains: one ring interface present, ring incomplete; interface results are interpretable, ring-wide ones are not"
+    },
+    "2ZVK": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:12.756204+00:00",
+      "title": "Crystal structure of PCNA in complex with DNA polymerase eta fragment",
+      "method": "X-ray",
+      "resolution_angstrom": 2.7,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2009-02-10T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\2ZVK.pdb",
+      "raw_sha256": "14f921bdcb9799419171bf3b0586336d1f5c92352f7bb5bb96326bc8f7294c5a",
+      "clean_path": "data\\processed\\2ZVK_clean.pdb",
+      "n_residues": 777,
+      "chain_sizes": {
+        "A": 246,
+        "U": 20,
+        "B": 243,
+        "V": 10,
+        "C": 247,
+        "W": 11
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "2ZVL": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:14.440751+00:00",
+      "title": "Crystal structure of PCNA in complex with DNA polymerase kappa fragment",
+      "method": "X-ray",
+      "resolution_angstrom": 2.5,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "3",
+        "4"
+      ],
+      "release_date": "2009-02-10T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\2ZVL.pdb",
+      "raw_sha256": "9e2b04822d09d2ee13986c834eaa3b96f207ec0fe3d9e1805628fdad34be5297",
+      "clean_path": "data\\processed\\2ZVL_clean.pdb",
+      "n_residues": 1543,
+      "chain_sizes": {
+        "A": 245,
+        "U": 11,
+        "B": 247,
+        "V": 13,
+        "C": 247,
+        "W": 12,
+        "D": 247,
+        "X": 10,
+        "E": 244,
+        "Y": 13,
+        "F": 243,
+        "Z": 11
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "n_pcna_length_chains": 6,
+      "assembly_warning": null
+    },
+    "2ZVM": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:17.167686+00:00",
+      "title": "Crystal structure of PCNA in complex with DNA polymerase iota fragment",
+      "method": "X-ray",
+      "resolution_angstrom": 2.3,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2009-02-10T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\2ZVM.pdb",
+      "raw_sha256": "79f46596ddac71040a99028f4c584af8875978cb090c992e9e54702a8b2360c6",
+      "clean_path": "data\\processed\\2ZVM_clean.pdb",
+      "n_residues": 776,
+      "chain_sizes": {
+        "A": 248,
+        "U": 13,
+        "B": 247,
+        "V": 10,
+        "C": 249,
+        "W": 9
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "3JA9": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:18.991883+00:00",
+      "title": "Structure of native human PCNA",
+      "method": "EM",
+      "resolution_angstrom": 22.0,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2015-12-09T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\3JA9.pdb",
+      "raw_sha256": "4f5cfdfd566595ce900f2168aa3311cd326ead3348bc01bca8c019a3cd584613",
+      "clean_path": "data\\processed\\3JA9_clean.pdb",
+      "n_residues": 765,
+      "chain_sizes": {
+        "A": 255,
+        "B": 255,
+        "C": 255
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "3P87": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:20.666120+00:00",
+      "title": "Structure of human PCNA bound to RNASEH2B PIP box peptide",
+      "method": "X-ray",
+      "resolution_angstrom": 2.99,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2011-02-02T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\3P87.pdb",
+      "raw_sha256": "308a28a195fdaf8c1301d9da52136668ff2a283b0a9749f4dd3f554ad4d5b73d",
+      "clean_path": "data\\processed\\3P87_clean.pdb",
+      "n_residues": 1539,
+      "chain_sizes": {
+        "A": 245,
+        "G": 11,
+        "B": 245,
+        "H": 12,
+        "C": 245,
+        "I": 12,
+        "D": 245,
+        "J": 11,
+        "E": 245,
+        "K": 12,
+        "F": 245,
+        "L": 11
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "n_pcna_length_chains": 6,
+      "assembly_warning": null
+    },
+    "3TBL": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:23.701548+00:00",
+      "title": "Structure of Mono-ubiquitinated PCNA: Implications for DNA Polymerase Switching and Okazaki Fragment Maturation",
+      "method": "X-ray",
+      "resolution_angstrom": 2.903,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2012-05-23T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\3TBL.pdb",
+      "raw_sha256": "361c49b91a246e34d466297b19bc403ac5b1e9067b4239c2e648b0c14890a860",
+      "clean_path": "data\\processed\\3TBL_clean.pdb",
+      "n_residues": 897,
+      "chain_sizes": {
+        "A": 250,
+        "B": 251,
+        "C": 252,
+        "D": 72,
+        "E": 72
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "3VKX": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:25.526118+00:00",
+      "title": "Structure of PCNA",
+      "method": "X-ray",
+      "resolution_angstrom": 2.1,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "2",
+        "3",
+        "4"
+      ],
+      "release_date": "2012-03-14T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\3VKX.pdb",
+      "raw_sha256": "90de25d15fbfab4cb3d9e87ac25f263cc4eec088f9e755b05dc64f60effe3ccc",
+      "clean_path": "data\\processed\\3VKX_clean.pdb",
+      "n_residues": 248,
+      "chain_sizes": {
+        "A": 248
+      },
+      "pcna_length_chains": [
+        "A"
+      ],
+      "n_pcna_length_chains": 1,
+      "assembly_warning": "single PCNA chain in the deposited file: a two-subunit interface pocket such as the AOH1996 site cannot exist here"
+    },
+    "3WGW": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:26.490162+00:00",
+      "title": "Structure of PCNA bound to a small molecule inhibitor",
+      "method": "X-ray",
+      "resolution_angstrom": 2.8,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "2",
+        "3"
+      ],
+      "release_date": "2014-02-05T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\3WGW.pdb",
+      "raw_sha256": "2950f9f9df071168566ca41fc9cabbe68cc55ee95931b758cb9d16df9171328e",
+      "clean_path": "data\\processed\\3WGW_clean.pdb",
+      "n_residues": 497,
+      "chain_sizes": {
+        "A": 248,
+        "B": 249
+      },
+      "pcna_length_chains": [
+        "A",
+        "B"
+      ],
+      "n_pcna_length_chains": 2,
+      "assembly_warning": "two PCNA chains: one ring interface present, ring incomplete; interface results are interpretable, ring-wide ones are not"
+    },
+    "4D2G": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:27.881235+00:00",
+      "title": "Crystal structure of human PCNA in complex with p15 peptide",
+      "method": "X-ray",
+      "resolution_angstrom": 2.65,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2015-03-18T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\4D2G.pdb",
+      "raw_sha256": "2bf3e79c29d8d0dcddec3229ff60f53f835b11c557d421b1683daf6cb95aa475",
+      "clean_path": "data\\processed\\4D2G_clean.pdb",
+      "n_residues": 814,
+      "chain_sizes": {
+        "A": 258,
+        "B": 256,
+        "C": 258,
+        "D": 21,
+        "E": 21
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "4RJF": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:29.555825+00:00",
+      "title": "Crystal structure of the human sliding clamp at 2.0 angstrom resolution",
+      "method": "X-ray",
+      "resolution_angstrom": 2.0072,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2015-08-26T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\4RJF.pdb",
+      "raw_sha256": "de10025cac939dbff8cd40098b651ff4ceb528d4b580a98bba055ba50bb17917",
+      "clean_path": "data\\processed\\4RJF_clean.pdb",
+      "n_residues": 814,
+      "chain_sizes": {
+        "A": 255,
+        "B": 20,
+        "C": 253,
+        "D": 19,
+        "E": 249,
+        "F": 18
+      },
+      "pcna_length_chains": [
+        "A",
+        "C",
+        "E"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "4ZTD": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:31.158516+00:00",
+      "title": "Crystal Structure of Human PCNA in complex with a TRAIP peptide",
+      "method": "X-ray",
+      "resolution_angstrom": 2.199,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2015-12-16T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\4ZTD.pdb",
+      "raw_sha256": "08e90f0507f2ee00ffbdefbdf43f346eedb9a6ff1b35dc968edbb01965b6e3db",
+      "clean_path": "data\\processed\\4ZTD_clean.pdb",
+      "n_residues": 787,
+      "chain_sizes": {
+        "A": 253,
+        "B": 253,
+        "C": 252,
+        "D": 12,
+        "E": 12,
+        "F": 5
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "5E0T": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:32.869919+00:00",
+      "title": "Human PCNA mutant - S228I",
+      "method": "X-ray",
+      "resolution_angstrom": 2.6653,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2016-04-20T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\5E0T.pdb",
+      "raw_sha256": "5fd48300d9d98b251f5cf82215594a1439d68201211026c4b65d8d5227ae4b18",
+      "clean_path": "data\\processed\\5E0T_clean.pdb",
+      "n_residues": 753,
+      "chain_sizes": {
+        "A": 248,
+        "B": 253,
+        "C": 252
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "5E0U": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:34.438925+00:00",
+      "title": "Human PCNA variant (S228I) complexed with p21 at 1.9 Angstroms",
+      "method": "X-ray",
+      "resolution_angstrom": 1.93,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2016-04-20T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\5E0U.pdb",
+      "raw_sha256": "73210fcb6d856970c7e52b5a2c7970055e7146544cabc10c1abfdbb6f9517699",
+      "clean_path": "data\\processed\\5E0U_clean.pdb",
+      "n_residues": 820,
+      "chain_sizes": {
+        "A": 255,
+        "B": 255,
+        "C": 255,
+        "D": 18,
+        "E": 19,
+        "F": 18
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "5E0V": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:35.920886+00:00",
+      "flag": "VARIANT_NOT_APO",
+      "flag_note": "PCNA S228I disease variant + FEN1 peptide; not apo WT (PMID 26688547)",
+      "title": "Human PCNA variant (S228I) complexed with FEN1 at 2.1 Angstroms",
+      "method": "X-ray",
+      "resolution_angstrom": 2.074,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2016-04-20T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\5E0V.pdb",
+      "raw_sha256": "4128eb921385044e25cd6b35565d7ca413aecf05f7a54e645ffebc3cf3e4612c",
+      "clean_path": "data\\processed\\5E0V_clean.pdb",
+      "n_residues": 523,
+      "chain_sizes": {
+        "A": 249,
+        "B": 247,
+        "C": 14,
+        "D": 13
+      },
+      "pcna_length_chains": [
+        "A",
+        "B"
+      ],
+      "n_pcna_length_chains": 2,
+      "assembly_warning": "two PCNA chains: one ring interface present, ring incomplete; interface results are interpretable, ring-wide ones are not"
+    },
+    "5IY4": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:38.583148+00:00",
+      "title": "Crystal structure of human PCNA in complex with the PIP box of DVC1",
+      "method": "X-ray",
+      "resolution_angstrom": 2.945,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2016-06-08T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\5IY4.pdb",
+      "raw_sha256": "93b20b25f4874d91966acfb2e2648bbbe5d8bd0c47f1b872ee2d7d1253d5194a",
+      "clean_path": "data\\processed\\5IY4_clean.pdb",
+      "n_residues": 790,
+      "chain_sizes": {
+        "A": 250,
+        "B": 14,
+        "C": 251,
+        "D": 14,
+        "E": 250,
+        "F": 11
+      },
+      "pcna_length_chains": [
+        "A",
+        "C",
+        "E"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "5MAV": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:40.413158+00:00",
+      "title": "Crystal structure of human PCNA in complex with PARG (poly(ADP-ribose) glycohydrolase) peptide.",
+      "method": "X-ray",
+      "resolution_angstrom": 2.575,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2017-08-02T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\5MAV.pdb",
+      "raw_sha256": "879947b54e18336abc56743a189907452c0c126a334631b6f11d4ae182326402",
+      "clean_path": "data\\processed\\5MAV_clean.pdb",
+      "n_residues": 1574,
+      "chain_sizes": {
+        "A": 254,
+        "C": 251,
+        "E": 251,
+        "B": 253,
+        "D": 243,
+        "F": 250,
+        "G": 14,
+        "H": 13,
+        "K": 12,
+        "L": 11,
+        "N": 10,
+        "M": 12
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "n_pcna_length_chains": 6,
+      "assembly_warning": null
+    },
+    "5MLO": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:43.379356+00:00",
+      "title": "Crystal structure of human PCNA in complex with ZRANB3 PIP box peptide",
+      "method": "X-ray",
+      "resolution_angstrom": 1.96,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "3"
+      ],
+      "release_date": "2017-06-28T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\5MLO.pdb",
+      "raw_sha256": "545710aa4bfd574157512c9aea88a9c55fac9a00b13cd48911dccc706b78abac",
+      "clean_path": "data\\processed\\5MLO_clean.pdb",
+      "n_residues": 797,
+      "chain_sizes": {
+        "A": 255,
+        "B": 10,
+        "C": 255,
+        "D": 11,
+        "E": 255,
+        "F": 11
+      },
+      "pcna_length_chains": [
+        "A",
+        "C",
+        "E"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "5MLW": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:45.279125+00:00",
+      "title": "Crystal structure of human PCNA in complex with ZRANB3 APIM motif peptide",
+      "method": "X-ray",
+      "resolution_angstrom": 2.45,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "3"
+      ],
+      "release_date": "2017-06-28T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\5MLW.pdb",
+      "raw_sha256": "9bac0e940ad57b4e56fd721655a083f1790a9a689bfe5f7543fd22b8f34fcd4b",
+      "clean_path": "data\\processed\\5MLW_clean.pdb",
+      "n_residues": 786,
+      "chain_sizes": {
+        "A": 253,
+        "B": 11,
+        "C": 248,
+        "D": 11,
+        "E": 253,
+        "F": 10
+      },
+      "pcna_length_chains": [
+        "A",
+        "C",
+        "E"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "5MOM": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:47.048837+00:00",
+      "title": "Crystal Structure of PCNA encoding the hypomorphic mutation S228I",
+      "method": "X-ray",
+      "resolution_angstrom": 2.27,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2017-01-25T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\5MOM.pdb",
+      "raw_sha256": "0a7c2fe2f48e8c321ce33934441c28ed3aed79eed077cd66c286be7c8bbbead6",
+      "clean_path": "data\\processed\\5MOM_clean.pdb",
+      "n_residues": 748,
+      "chain_sizes": {
+        "A": 251,
+        "B": 249,
+        "C": 248
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "5YCO": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:49.092164+00:00",
+      "title": "Complex structure of PCNA with UHRF2",
+      "method": "X-ray",
+      "resolution_angstrom": 2.199,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "3",
+        "4"
+      ],
+      "release_date": "2017-11-15T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\5YCO.pdb",
+      "raw_sha256": "280f0950720f0c6233eb2ffe2ed25704deebeef8df671ce84eca5984ec41d1d1",
+      "clean_path": "data\\processed\\5YCO_clean.pdb",
+      "n_residues": 1014,
+      "chain_sizes": {
+        "A": 250,
+        "B": 250,
+        "C": 248,
+        "D": 250,
+        "E": 8,
+        "F": 8
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "n_pcna_length_chains": 4,
+      "assembly_warning": null
+    },
+    "5YD8": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:51.298321+00:00",
+      "title": "Crystal structure of human PCNA in complex with APIM of human ZRANB3",
+      "method": "X-ray",
+      "resolution_angstrom": 2.3,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2018-04-18T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\5YD8.pdb",
+      "raw_sha256": "a5dd8ed023215342230bea3dbc94b2601a4bffb4bc6dbd7871cdbda3eceb8291",
+      "clean_path": "data\\processed\\5YD8_clean.pdb",
+      "n_residues": 764,
+      "chain_sizes": {
+        "Y": 243,
+        "X": 248,
+        "Z": 247,
+        "W": 8,
+        "U": 11,
+        "V": 7
+      },
+      "pcna_length_chains": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "6CBI": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:52.921140+00:00",
+      "title": "PCNA in complex with inhibitor",
+      "method": "X-ray",
+      "resolution_angstrom": 2.75,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "3"
+      ],
+      "release_date": "2018-07-04T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\6CBI.pdb",
+      "raw_sha256": "e3a90e3b4a39263cef4c4cc0cb658d38e558965004a79c234a67fc5ef134231a",
+      "clean_path": "data\\processed\\6CBI_clean.pdb",
+      "n_residues": 1535,
+      "chain_sizes": {
+        "A": 248,
+        "C": 247,
+        "E": 255,
+        "B": 246,
+        "D": 249,
+        "F": 253,
+        "H": 10,
+        "I": 7,
+        "J": 10,
+        "K": 10
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "n_pcna_length_chains": 6,
+      "assembly_warning": null
+    },
+    "6EHT": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:56.042365+00:00",
+      "title": "Modulation of PCNA sliding surface by p15PAF suggests a suppressive mechanism for cisplatin-induced DNA lesion bypass by pol eta holoenzyme",
+      "method": "X-ray",
+      "resolution_angstrom": 3.2,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2018-08-08T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\6EHT.pdb",
+      "raw_sha256": "bc65ff32ecb9a2f9610ac66f102bd7a2a01a19dfaf246b32d38ad8af5be5037f",
+      "clean_path": "data\\processed\\6EHT_clean.pdb",
+      "n_residues": 802,
+      "chain_sizes": {
+        "A": 254,
+        "B": 253,
+        "C": 256,
+        "D": 20,
+        "E": 19
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "6FCM": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:01:58.069497+00:00",
+      "title": "Crystal structure of human PCNA",
+      "method": "X-ray",
+      "resolution_angstrom": 2.8,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2019-01-30T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\6FCM.pdb",
+      "raw_sha256": "e32c1ada2935a1dbcde9688d9989f46bbd3660e5031358bdcbd23f6e6ad9d8fa",
+      "clean_path": "data\\processed\\6FCM_clean.pdb",
+      "n_residues": 755,
+      "chain_sizes": {
+        "A": 250,
+        "C": 254,
+        "E": 251
+      },
+      "pcna_length_chains": [
+        "A",
+        "C",
+        "E"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "6FCN": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:02:00.585858+00:00",
+      "title": "Crystal structure of human PCNA soaked with p47phox(106-127) peptide",
+      "method": "X-ray",
+      "resolution_angstrom": 3.22,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2019-01-30T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\6FCN.pdb",
+      "raw_sha256": "a4e43a8d50e08737334e330db548f0c9ff9e02bf82605c47c9dd59f388751ae3",
+      "clean_path": "data\\processed\\6FCN_clean.pdb",
+      "n_residues": 755,
+      "chain_sizes": {
+        "A": 252,
+        "C": 252,
+        "E": 251
+      },
+      "pcna_length_chains": [
+        "A",
+        "C",
+        "E"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "6GIS": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:02:02.945667+00:00",
+      "title": "Structural basis of human clamp sliding on DNA",
+      "method": "X-ray",
+      "resolution_angstrom": 2.82,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2018-05-30T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\6GIS.pdb",
+      "raw_sha256": "965fc9c1c2180760b0c5773048c3bbf9c606bbddc1e1329cb1829be2d241b2a0",
+      "clean_path": "data\\processed\\6GIS_clean.pdb",
+      "n_residues": 744,
+      "chain_sizes": {
+        "A": 248,
+        "B": 250,
+        "C": 246
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "6GWS": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:02:05.161503+00:00",
+      "title": "Crystal structure of human PCNA in complex with three p15 peptides",
+      "method": "X-ray",
+      "resolution_angstrom": 2.9,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2018-08-22T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\6GWS.pdb",
+      "raw_sha256": "3baec99743f21000f79ba60789c6cef404516164e0cf298a9ee78ae544da7bfe",
+      "clean_path": "data\\processed\\6GWS_clean.pdb",
+      "n_residues": 831,
+      "chain_sizes": {
+        "A": 255,
+        "B": 255,
+        "C": 255,
+        "D": 21,
+        "E": 22,
+        "F": 23
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "6HVO": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:02:07.338099+00:00",
+      "title": "Crystal structure of human PCNA in complex with three peptides of p12 subunit of human polymerase delta",
+      "method": "X-ray",
+      "resolution_angstrom": 2.1,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "3"
+      ],
+      "release_date": "2019-01-23T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\6HVO.pdb",
+      "raw_sha256": "9f6060589632f0442b811ee495683a9b656979cbaa4e9ded317fc3af27996b19",
+      "clean_path": "data\\processed\\6HVO_clean.pdb",
+      "n_residues": 795,
+      "chain_sizes": {
+        "A": 254,
+        "B": 252,
+        "C": 252,
+        "D": 12,
+        "F": 13,
+        "E": 12
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "6K3A": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:02:09.241434+00:00",
+      "title": "Crystal structure of human PCNA in complex with DNMT1 PIP box motif.",
+      "method": "X-ray",
+      "resolution_angstrom": 2.3,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2019-06-26T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\6K3A.pdb",
+      "raw_sha256": "133c8a01a389388fec3368aaf8327d76f42de2fe4a5714ac67a1c4f2dba43945",
+      "clean_path": "data\\processed\\6K3A_clean.pdb",
+      "n_residues": 762,
+      "chain_sizes": {
+        "A": 241,
+        "B": 13,
+        "C": 241,
+        "D": 13,
+        "E": 241,
+        "F": 13
+      },
+      "pcna_length_chains": [
+        "A",
+        "C",
+        "E"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "6QC0": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:02:11.563975+00:00",
+      "title": "PCNA complex with Cdt2 C-terminal PIP-box peptide",
+      "method": "X-ray",
+      "resolution_angstrom": 3.5,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2019-01-23T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\6QC0.pdb",
+      "raw_sha256": "1aad29bb03a3822b23b00d5d60e425abc828a1da8812edaf814022a82a20ec51",
+      "clean_path": "data\\processed\\6QC0_clean.pdb",
+      "n_residues": 797,
+      "chain_sizes": {
+        "A": 254,
+        "C": 255,
+        "E": 255,
+        "B": 11,
+        "D": 11,
+        "F": 11
+      },
+      "pcna_length_chains": [
+        "A",
+        "C",
+        "E"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "6QCG": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:02:13.518982+00:00",
+      "title": "PCNA complex with Cdt1 N-terminal PIP-box peptide",
+      "method": "X-ray",
+      "resolution_angstrom": 3.4,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2019-01-23T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\6QCG.pdb",
+      "raw_sha256": "77629955655bb298c2602e86eafe962e63efdda0093833dcf4a7065f1b03f8f4",
+      "clean_path": "data\\processed\\6QCG_clean.pdb",
+      "n_residues": 1578,
+      "chain_sizes": {
+        "A": 251,
+        "C": 250,
+        "B": 255,
+        "E": 255,
+        "D": 250,
+        "F": 257,
+        "I": 10,
+        "G": 10,
+        "H": 10,
+        "J": 10,
+        "K": 10,
+        "L": 10
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "n_pcna_length_chains": 6,
+      "assembly_warning": null
+    },
+    "6S1M": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:02:17.576743+00:00",
+      "title": "Human polymerase delta holoenzyme Conformer 1",
+      "method": "EM",
+      "resolution_angstrom": 4.27,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "8",
+        "9",
+        "10"
+      ],
+      "release_date": "2019-12-25T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\6S1M.pdb",
+      "raw_sha256": "7008cee046a3214d8f508fb24be9962a68e2074bd675777e408b30dbb31a84a1",
+      "clean_path": "data\\processed\\6S1M_clean.pdb",
+      "n_residues": 2399,
+      "chain_sizes": {
+        "A": 1010,
+        "B": 431,
+        "C": 143,
+        "D": 66,
+        "E": 251,
+        "F": 249,
+        "G": 249
+      },
+      "pcna_length_chains": [
+        "E",
+        "F",
+        "G"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "6S1N": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:02:26.766034+00:00",
+      "title": "Human polymerase delta holoenzyme Conformer 2",
+      "method": "EM",
+      "resolution_angstrom": 4.86,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "8",
+        "9",
+        "10"
+      ],
+      "release_date": "2019-12-25T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\6S1N.pdb",
+      "raw_sha256": "bb194b1b2481f8818833722f5821fa90dd0c889bc8eb8b767a057af5a2578bd1",
+      "clean_path": "data\\processed\\6S1N_clean.pdb",
+      "n_residues": 2399,
+      "chain_sizes": {
+        "A": 1010,
+        "B": 431,
+        "C": 143,
+        "D": 66,
+        "E": 251,
+        "F": 249,
+        "G": 249
+      },
+      "pcna_length_chains": [
+        "E",
+        "F",
+        "G"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "6S1O": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:02:34.287413+00:00",
+      "title": "Human polymerase delta holoenzyme Conformer 3",
+      "method": "EM",
+      "resolution_angstrom": 8.1,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "8",
+        "9",
+        "10"
+      ],
+      "release_date": "2019-12-25T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\6S1O.pdb",
+      "raw_sha256": "cd20fb387b0af58bd1f6fde357d084da2fa935d660fb6a65b63a4adfe323b9d2",
+      "clean_path": "data\\processed\\6S1O_clean.pdb",
+      "n_residues": 2399,
+      "chain_sizes": {
+        "A": 1010,
+        "B": 431,
+        "C": 143,
+        "D": 66,
+        "E": 251,
+        "F": 249,
+        "G": 249
+      },
+      "pcna_length_chains": [
+        "E",
+        "F",
+        "G"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "6TNY": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:02:40.685081+00:00",
+      "title": "Processive human polymerase delta holoenzyme",
+      "method": "EM",
+      "resolution_angstrom": 3.08,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "8",
+        "9",
+        "10"
+      ],
+      "release_date": "2019-12-18T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\6TNY.pdb",
+      "raw_sha256": "b20616f73776041ef480be481d0289f18e7396435defa2227501c7e030b03cff",
+      "clean_path": "data\\processed\\6TNY_clean.pdb",
+      "n_residues": 2399,
+      "chain_sizes": {
+        "A": 1010,
+        "B": 431,
+        "C": 143,
+        "D": 66,
+        "E": 251,
+        "F": 249,
+        "G": 249
+      },
+      "pcna_length_chains": [
+        "E",
+        "F",
+        "G"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "6TNZ": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:02:46.428970+00:00",
+      "title": "Human polymerase delta-FEN1-PCNA toolbelt",
+      "method": "EM",
+      "resolution_angstrom": 4.05,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "9",
+        "10",
+        "11"
+      ],
+      "release_date": "2019-12-18T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\6TNZ.pdb",
+      "raw_sha256": "4103b04b89c2a9389e3f154df3344093a6a02aa08b9b8db85409dd531932ae45",
+      "clean_path": "data\\processed\\6TNZ_clean.pdb",
+      "n_residues": 2705,
+      "chain_sizes": {
+        "A": 1010,
+        "B": 431,
+        "C": 143,
+        "D": 66,
+        "E": 251,
+        "F": 249,
+        "G": 249,
+        "H": 306
+      },
+      "pcna_length_chains": [
+        "E",
+        "F",
+        "G"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "6VVO": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:02:54.239774+00:00",
+      "title": "Structure of the human clamp loader (Replication Factor C, RFC) bound to the sliding clamp (Proliferating Cell Nuclear Antigen, PCNA)",
+      "method": "EM",
+      "resolution_angstrom": 3.4,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "7",
+        "8",
+        "9"
+      ],
+      "release_date": "2020-02-26T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\6VVO.pdb",
+      "raw_sha256": "7d6f255548b421e3c4f90771a2594220745710d8dff36da84fb674182a465a34",
+      "clean_path": "data\\processed\\6VVO_clean.pdb",
+      "n_residues": 2493,
+      "chain_sizes": {
+        "A": 448,
+        "B": 316,
+        "C": 312,
+        "D": 304,
+        "E": 346,
+        "F": 254,
+        "G": 257,
+        "H": 256
+      },
+      "pcna_length_chains": [
+        "F",
+        "G",
+        "H"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "7EFA": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:03:00.951092+00:00",
+      "title": "Crystal structure of the complex between the C-terminal domain of mouse MUTYH and human PCNA",
+      "method": "X-ray",
+      "resolution_angstrom": 2.7,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2021-06-23T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\7EFA.pdb",
+      "raw_sha256": "2b3e0f431afb4b32c4f13a4556184f17e681b68386b1cef1e616fc24f262bc81",
+      "clean_path": "data\\processed\\7EFA_clean.pdb",
+      "n_residues": 401,
+      "chain_sizes": {
+        "A": 256,
+        "B": 145
+      },
+      "pcna_length_chains": [
+        "A"
+      ],
+      "n_pcna_length_chains": 1,
+      "assembly_warning": "single PCNA chain in the deposited file: a two-subunit interface pocket such as the AOH1996 site cannot exist here"
+    },
+    "7KQ0": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:03:02.413088+00:00",
+      "title": "PCNA bound to peptide mimetic",
+      "method": "X-ray",
+      "resolution_angstrom": 2.4,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2021-05-19T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\7KQ0.pdb",
+      "raw_sha256": "93a6ff90e1356f75dbb04463a22ac7e18c96d15474995326a88f678235f04abb",
+      "clean_path": "data\\processed\\7KQ0_clean.pdb",
+      "n_residues": 807,
+      "chain_sizes": {
+        "A": 257,
+        "B": 13,
+        "C": 255,
+        "D": 14,
+        "E": 255,
+        "F": 13
+      },
+      "pcna_length_chains": [
+        "A",
+        "C",
+        "E"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "7KQ1": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:03:04.721464+00:00",
+      "title": "PCNA bound to truncated peptide mimetic",
+      "method": "X-ray",
+      "resolution_angstrom": 3.3,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2021-05-19T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\7KQ1.pdb",
+      "raw_sha256": "8e50fa6277a6dc95d6197b566c9b5fcce64962b108fd82085a4645b0f7d5406a",
+      "clean_path": "data\\processed\\7KQ1_clean.pdb",
+      "n_residues": 816,
+      "chain_sizes": {
+        "A": 257,
+        "B": 15,
+        "C": 257,
+        "D": 15,
+        "E": 259,
+        "F": 13
+      },
+      "pcna_length_chains": [
+        "A",
+        "C",
+        "E"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "7M5L": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:03:06.988916+00:00",
+      "title": "PCNA bound to peptide mimetic with linker",
+      "method": "X-ray",
+      "resolution_angstrom": 3.0,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "3"
+      ],
+      "release_date": "2021-08-11T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\7M5L.pdb",
+      "raw_sha256": "ea72f9d0d966afa1647f2e82c6d88d222e8182066189154e0a4afd3bc843edc2",
+      "clean_path": "data\\processed\\7M5L_clean.pdb",
+      "n_residues": 799,
+      "chain_sizes": {
+        "A": 257,
+        "B": 257,
+        "C": 255,
+        "E": 11,
+        "D": 8,
+        "F": 11
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "7M5M": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:03:09.319941+00:00",
+      "title": "PCNA bound to peptide mimetic",
+      "method": "X-ray",
+      "resolution_angstrom": 3.0,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "3"
+      ],
+      "release_date": "2021-08-11T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\7M5M.pdb",
+      "raw_sha256": "06d4f249ba56f04d86a8617e6432caf6227366a88341ddf6ac11763a9f66ae81",
+      "clean_path": "data\\processed\\7M5M_clean.pdb",
+      "n_residues": 782,
+      "chain_sizes": {
+        "A": 255,
+        "B": 254,
+        "C": 254,
+        "D": 10,
+        "E": 9
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "7M5N": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:03:11.389466+00:00",
+      "title": "PCNA bound to peptide mimetic with linker",
+      "method": "X-ray",
+      "resolution_angstrom": 3.11,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "3"
+      ],
+      "release_date": "2021-08-11T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\7M5N.pdb",
+      "raw_sha256": "b0f3017e580c0c2fb679edc63335eff0c08a79510b4ed077943698332aeee65a",
+      "clean_path": "data\\processed\\7M5N_clean.pdb",
+      "n_residues": 772,
+      "chain_sizes": {
+        "A": 254,
+        "B": 253,
+        "C": 248,
+        "E": 8,
+        "D": 9
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "7NV0": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:03:14.169178+00:00",
+      "title": "Human Pol Kappa holoenzyme with wt PCNA",
+      "method": "EM",
+      "resolution_angstrom": 3.4,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "5"
+      ],
+      "release_date": "2021-11-10T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\7NV0.pdb",
+      "raw_sha256": "1323f25e119fa3ae17f14bb83176ac7ac731aa8c93f5ac0b28cfd2ab0e935a1f",
+      "clean_path": "data\\processed\\7NV0_clean.pdb",
+      "n_residues": 1180,
+      "chain_sizes": {
+        "A": 430,
+        "B": 248,
+        "C": 253,
+        "D": 249
+      },
+      "pcna_length_chains": [
+        "B",
+        "C",
+        "D"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "7NV1": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:03:17.598166+00:00",
+      "title": "Human Pol Kappa holoenzyme with Ub-PCNA",
+      "method": "EM",
+      "resolution_angstrom": 6.4,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "5"
+      ],
+      "release_date": "2021-11-03T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\7NV1.pdb",
+      "raw_sha256": "b7d2c0eb12887bd4e92d413c38ef7aafb81211c033d2cc60fdb914af14c3f909",
+      "clean_path": "data\\processed\\7NV1_clean.pdb",
+      "n_residues": 1180,
+      "chain_sizes": {
+        "B": 248,
+        "C": 253,
+        "D": 249,
+        "A": 430
+      },
+      "pcna_length_chains": [
+        "B",
+        "C",
+        "D"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "7QNZ": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:03:21.217728+00:00",
+      "title": "human Lig1-DNA-PCNA complex reconstituted in absence of ATP",
+      "method": "EM",
+      "resolution_angstrom": 4.58,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "6"
+      ],
+      "release_date": "2023-01-11T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\7QNZ.pdb",
+      "raw_sha256": "affc467a87c7d8318500ef094a406a2d8c2ed72219eadd44601c7642ac02559c",
+      "clean_path": "data\\processed\\7QNZ_clean.pdb",
+      "n_residues": 1390,
+      "chain_sizes": {
+        "A": 640,
+        "B": 249,
+        "C": 248,
+        "D": 253
+      },
+      "pcna_length_chains": [
+        "B",
+        "C",
+        "D"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "7QO1": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:03:25.179594+00:00",
+      "title": "complex of DNA ligase I and FEN1 on PCNA and DNA",
+      "method": "EM",
+      "resolution_angstrom": 4.4,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "7"
+      ],
+      "release_date": "2023-01-11T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\7QO1.pdb",
+      "raw_sha256": "16ddc2a062f963b2e8c18509d518d26e6308827c399d1b6b5459fc58a47c086d",
+      "clean_path": "data\\processed\\7QO1_clean.pdb",
+      "n_residues": 1694,
+      "chain_sizes": {
+        "A": 640,
+        "B": 255,
+        "F": 252,
+        "G": 246,
+        "Y": 301
+      },
+      "pcna_length_chains": [
+        "B",
+        "F",
+        "G"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "8B8T": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:03:30.034100+00:00",
+      "title": "Open conformation of the complex of DNA ligase I on PCNA and DNA in the presence of ATP",
+      "method": "EM",
+      "resolution_angstrom": 4.2,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2023-01-11T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\8B8T.pdb",
+      "raw_sha256": "0a5c985bbbe1d9ebf8a8f9f89e02f2937c1833478746229c03af329461ac1ea0",
+      "clean_path": "data\\processed\\8B8T_clean.pdb",
+      "n_residues": 989,
+      "chain_sizes": {
+        "A": 241,
+        "E": 251,
+        "F": 249,
+        "G": 248
+      },
+      "pcna_length_chains": [
+        "A",
+        "E",
+        "F",
+        "G"
+      ],
+      "n_pcna_length_chains": 4,
+      "assembly_warning": null
+    },
+    "8COB": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:03:32.367133+00:00",
+      "title": "Crystal structure of human PCNA in complex with ERCC6L2 PIP box peptide",
+      "method": "X-ray",
+      "resolution_angstrom": 2.73,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2023-04-19T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\8COB.pdb",
+      "raw_sha256": "682ce2cfde86bbf78121183bcf0d5b19b276fcbe6565a9142b0d9d28c4e341e3",
+      "clean_path": "data\\processed\\8COB_clean.pdb",
+      "n_residues": 779,
+      "chain_sizes": {
+        "A": 247,
+        "B": 11,
+        "C": 249,
+        "D": 11,
+        "E": 249,
+        "F": 12
+      },
+      "pcna_length_chains": [
+        "A",
+        "C",
+        "E"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "8E84": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:03:34.044190+00:00",
+      "title": "Human PCNA mutant- C148S",
+      "method": "X-ray",
+      "resolution_angstrom": 3.1,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2023-04-12T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\8E84.pdb",
+      "raw_sha256": "a1400b82d727e2a62daa0dfa528804244c2ff276609954517e34069cc420916f",
+      "clean_path": "data\\processed\\8E84_clean.pdb",
+      "n_residues": 738,
+      "chain_sizes": {
+        "A": 246,
+        "B": 247,
+        "C": 245
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "8F5Q": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:03:36.814205+00:00",
+      "title": "Crystal structure of human PCNA in complex with the PIP box of FBH1",
+      "method": "X-ray",
+      "resolution_angstrom": 1.9,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2023-09-27T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\8F5Q.pdb",
+      "raw_sha256": "9deb2c3ef364b0151d8fcc23c87c4840b0ac6cbf0b1eb11fff5380cf6931c953",
+      "clean_path": "data\\processed\\8F5Q_clean.pdb",
+      "n_residues": 746,
+      "chain_sizes": {
+        "A": 237,
+        "B": 8,
+        "C": 244,
+        "D": 8,
+        "E": 240,
+        "F": 9
+      },
+      "pcna_length_chains": [
+        "A",
+        "C",
+        "E"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "8GCJ": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:03:38.877694+00:00",
+      "title": "PCNA",
+      "method": "X-ray",
+      "resolution_angstrom": 2.85,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2024-05-29T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\8GCJ.pdb",
+      "raw_sha256": "5a31b2af9d5ca66861a37a690f2cb62765a30aec30cbf9b1fd421e0dacf43122",
+      "clean_path": "data\\processed\\8GCJ_clean.pdb",
+      "n_residues": 1514,
+      "chain_sizes": {
+        "A": 250,
+        "C": 249,
+        "E": 256,
+        "F": 257,
+        "B": 253,
+        "D": 249
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "n_pcna_length_chains": 6,
+      "assembly_warning": null
+    },
+    "8GL9": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:03:43.778481+00:00",
+      "title": "Co-crystal structure of caPCNA bound to AOH1160 derivative 1LE",
+      "method": "X-ray",
+      "resolution_angstrom": 2.81,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "2",
+        "3"
+      ],
+      "release_date": "2023-07-26T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\8GL9.pdb",
+      "raw_sha256": "dba559b1cda6aabce4f7da387cd62722563759a6b221e0c5f7c83e664da7ae6d",
+      "clean_path": "data\\processed\\8GL9_clean.pdb",
+      "n_residues": 962,
+      "chain_sizes": {
+        "A": 240,
+        "B": 240,
+        "C": 240,
+        "D": 242
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "n_pcna_length_chains": 4,
+      "assembly_warning": null
+    },
+    "8GLA": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:03:46.898710+00:00",
+      "flag": "POSITIVE_CONTROL",
+      "flag_note": "AOH1996/ZQZ bound at the A-B interface; 3.77 A, above the 3.5 A filter; in PCNA fine-tuning, so not independent (PMID 37531956)",
+      "title": "Co-crystal structure of caPCNA bound to the AOH1996 derivative, AOH1996-1LE",
+      "method": "X-ray",
+      "resolution_angstrom": 3.77,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "2",
+        "3"
+      ],
+      "release_date": "2023-07-26T00:00:00.000+00:00",
+      "source_format": "cached",
+      "raw_path": "data\\raw\\8GLA.pdb",
+      "raw_sha256": "79cc39d2253f0d36728ecfbc2588e751169bfcbc36f4d7e8215663fef87195cd",
+      "clean_path": "data\\processed\\8GLA_clean.pdb",
+      "n_residues": 952,
+      "chain_sizes": {
+        "A": 236,
+        "B": 240,
+        "C": 234,
+        "D": 242
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "n_pcna_length_chains": 4,
+      "assembly_warning": null
+    },
+    "8UI7": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:03:49.648734+00:00",
+      "title": "Cryo-EM map of human clmap-clamp loader ATAD5-RFC-gapped PCNA complex in intermediate state 3",
+      "method": "EM",
+      "resolution_angstrom": 4.2,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "7",
+        "8",
+        "9"
+      ],
+      "release_date": "2024-05-29T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\8UI7.pdb",
+      "raw_sha256": "50dc1e9d421dbd46200a68539eb263e3b68fd3f251b4c5db33366fae2c8406c4",
+      "clean_error": "parse failed: Empty file.",
+      "clean_path": "data\\processed\\8UI7_clean.pdb"
+    },
+    "8UI8": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:03:50.493102+00:00",
+      "title": "Cryo-EM map of human clamp-clamp loader ATAD5-RFC-two PCNAs complex in intermediate state 3",
+      "method": "EM",
+      "resolution_angstrom": 3.1,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "7",
+        "8",
+        "9"
+      ],
+      "release_date": "2024-05-29T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\8UI8.pdb",
+      "raw_sha256": "9f16b0418b803ed5721ac75996d7e21dc9c7213a8789cc47e8f5db88e2785fb3",
+      "clean_path": "data\\processed\\8UI8_clean.pdb",
+      "n_residues": 2499,
+      "chain_sizes": {
+        "A": 643,
+        "B": 319,
+        "C": 339,
+        "D": 328,
+        "E": 348,
+        "F": 261,
+        "G": 261
+      },
+      "pcna_length_chains": [
+        "F",
+        "G"
+      ],
+      "n_pcna_length_chains": 2,
+      "assembly_warning": "two PCNA chains: one ring interface present, ring incomplete; interface results are interpretable, ring-wide ones are not"
+    },
+    "8UI9": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:03:58.142680+00:00",
+      "title": "Cryo-EM map of human clamp-clamp loader ATAD5-RFC-cracked PCNA complex in intermediate state 2",
+      "method": "EM",
+      "resolution_angstrom": 3.5,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "7",
+        "8",
+        "9"
+      ],
+      "release_date": "2024-05-29T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\8UI9.pdb",
+      "raw_sha256": "e377c3dae0fb016fd1741657ecf631c6cf64d2aeebdb33c9e86e6a61d4c33dc0",
+      "clean_path": "data\\processed\\8UI9_clean.pdb",
+      "n_residues": 2760,
+      "chain_sizes": {
+        "A": 643,
+        "B": 319,
+        "C": 339,
+        "D": 328,
+        "E": 348,
+        "F": 261,
+        "G": 261,
+        "H": 261
+      },
+      "pcna_length_chains": [
+        "F",
+        "G",
+        "H"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "8UII": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:04:06.498352+00:00",
+      "title": "Cryo-EM map of human clamp-clamp loader ATAD5-RFC-closed PCNA complex in intermediate state 1",
+      "method": "EM",
+      "resolution_angstrom": 3.04,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "7",
+        "8",
+        "9"
+      ],
+      "release_date": "2024-05-29T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\8UII.pdb",
+      "raw_sha256": "ba235aff88d4f32a198dfe888acab03e3ae52b7185ed56abcfd03811d6c8fcc2",
+      "clean_path": "data\\processed\\8UII_clean.pdb",
+      "n_residues": 2743,
+      "chain_sizes": {
+        "A": 641,
+        "B": 319,
+        "C": 324,
+        "D": 328,
+        "E": 348,
+        "F": 261,
+        "G": 261,
+        "H": 261
+      },
+      "pcna_length_chains": [
+        "F",
+        "G",
+        "H"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "8UMT": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:04:14.460146+00:00",
+      "title": "Atomic model of the human CTF18-RFC-PCNA binary complex in the three-subunit binding state (state 2)",
+      "method": "EM",
+      "resolution_angstrom": 3.33,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "7",
+        "8",
+        "9"
+      ],
+      "release_date": "2024-05-08T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\8UMT.pdb",
+      "raw_sha256": "5fcef3ea5543ee69f059fd52fa2990f416caf66b7f0d7326f407a8c6f37ec626",
+      "clean_path": "data\\processed\\8UMT_clean.pdb",
+      "n_residues": 2625,
+      "chain_sizes": {
+        "A": 537,
+        "B": 316,
+        "C": 322,
+        "D": 325,
+        "E": 345,
+        "F": 258,
+        "G": 261,
+        "H": 261
+      },
+      "pcna_length_chains": [
+        "F",
+        "G",
+        "H"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "8UMU": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:04:23.721580+00:00",
+      "title": "Atomic model of the human CTF18-RFC-PCNA binary complex in the four-subunit binding state (state 3)",
+      "method": "EM",
+      "resolution_angstrom": 3.16,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "7",
+        "8",
+        "9"
+      ],
+      "release_date": "2024-05-08T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\8UMU.pdb",
+      "raw_sha256": "f025e153ad59b4b304055fb2812967d2743a0a088cf2471a5c854ca42214b38c",
+      "clean_path": "data\\processed\\8UMU_clean.pdb",
+      "n_residues": 2603,
+      "chain_sizes": {
+        "A": 515,
+        "B": 316,
+        "C": 322,
+        "D": 327,
+        "E": 348,
+        "F": 256,
+        "G": 261,
+        "H": 258
+      },
+      "pcna_length_chains": [
+        "F",
+        "G",
+        "H"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "8UMV": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:04:31.312757+00:00",
+      "title": "Atomic model of the human CTF18-RFC-PCNA-DNA ternary complex with narrow PCNA opening state I (state 5)",
+      "method": "EM",
+      "resolution_angstrom": 2.75,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "9",
+        "10",
+        "11"
+      ],
+      "release_date": "2024-05-08T00:00:00.000+00:00",
+      "source_format": "mmcif_converted",
+      "raw_path": "data\\raw\\8UMV.pdb",
+      "raw_sha256": "763a7940571e946d635d4978b2a9073f07402c3eb47810c7f0e8f18336143d38",
+      "cif_path": "data\\raw_intake\\pcna_expanded_2026_12\\mmcif\\8UMV.cif",
+      "clean_path": "data\\processed\\8UMV_clean.pdb",
+      "n_residues": 2647,
+      "chain_sizes": {
+        "A": 546,
+        "B": 319,
+        "C": 325,
+        "D": 329,
+        "E": 348,
+        "F": 258,
+        "G": 261,
+        "H": 261
+      },
+      "pcna_length_chains": [
+        "F",
+        "G",
+        "H"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "8UMW": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:04:39.718547+00:00",
+      "title": "Atomic model of the human CTF18-RFC-PCNA-DNA ternary complex in the five-subunit binding state (state 4)",
+      "method": "EM",
+      "resolution_angstrom": 2.93,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "9",
+        "10",
+        "11"
+      ],
+      "release_date": "2024-05-08T00:00:00.000+00:00",
+      "fetch_error": "mmCIF->PDB conversion failed: invalid vector subscript",
+      "cif_path": "data\\raw_intake\\pcna_expanded_2026_12\\mmcif\\8UMW.cif"
+    },
+    "8UMY": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:04:41.519656+00:00",
+      "title": "Atomic model of the human CTF18-RFC-PCNA-DNA ternary complex with narrow PCNA opening state II (state 6)",
+      "method": "EM",
+      "resolution_angstrom": 2.83,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "9",
+        "10",
+        "11"
+      ],
+      "release_date": "2024-05-08T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\8UMY.pdb",
+      "raw_sha256": "3be336b9a60df1b2bd920755b0e0981ebf9b5d23c926468fff98b6075d713e67",
+      "clean_path": "data\\processed\\8UMY_clean.pdb",
+      "n_residues": 2647,
+      "chain_sizes": {
+        "A": 546,
+        "B": 319,
+        "C": 325,
+        "D": 329,
+        "E": 348,
+        "F": 258,
+        "G": 261,
+        "H": 261
+      },
+      "pcna_length_chains": [
+        "F",
+        "G",
+        "H"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "8UN0": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:04:50.225570+00:00",
+      "title": "Atomic model of the human CTF18-RFC-PCNA-DNA ternary complex with cracked and closed PCNA (state 7)",
+      "method": "EM",
+      "resolution_angstrom": 3.0,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "9",
+        "10",
+        "11"
+      ],
+      "release_date": "2024-05-08T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\8UN0.pdb",
+      "raw_sha256": "de0a7e5f6b57e90a14b9279417bf830dce6d41927601a31728cc96113e7d7f1b",
+      "clean_path": "data\\processed\\8UN0_clean.pdb",
+      "n_residues": 2647,
+      "chain_sizes": {
+        "A": 546,
+        "B": 319,
+        "C": 325,
+        "D": 329,
+        "E": 348,
+        "F": 258,
+        "G": 261,
+        "H": 261
+      },
+      "pcna_length_chains": [
+        "F",
+        "G",
+        "H"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "8YJH": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:04:58.974517+00:00",
+      "title": "Structure of the human endogenous PCNA-FEN1 complex - State A",
+      "method": "EM",
+      "resolution_angstrom": 3.68,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2024-12-04T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\8YJH.pdb",
+      "raw_sha256": "206c7789450dd86fe7e6c82fa78fdea6a6665afd4a23feec7c124a8caf8e5327",
+      "clean_path": "data\\processed\\8YJH_clean.pdb",
+      "n_residues": 1115,
+      "chain_sizes": {
+        "B": 255,
+        "C": 255,
+        "A": 254,
+        "D": 351
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "8YJL": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:05:03.100463+00:00",
+      "title": "Structure of the human endogenous PCNA-FEN1 complex - State B",
+      "method": "EM",
+      "resolution_angstrom": 3.51,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2024-12-04T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\8YJL.pdb",
+      "raw_sha256": "fcc642b8e112e75317a016241fc074f1533e8642a2d0368093b2f0c1073ac2d8",
+      "clean_path": "data\\processed\\8YJL_clean.pdb",
+      "n_residues": 1115,
+      "chain_sizes": {
+        "C": 256,
+        "B": 254,
+        "A": 254,
+        "D": 351
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "8YJQ": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:05:07.388668+00:00",
+      "title": "Structure of the human endogenous PCNA-FEN1 complex - State C",
+      "method": "EM",
+      "resolution_angstrom": 3.51,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2024-12-04T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\8YJQ.pdb",
+      "raw_sha256": "1baa922f06ddf2ca82dacd4c022e3774e2f0d1c6829c7712faff8b31acb76234",
+      "clean_path": "data\\processed\\8YJQ_clean.pdb",
+      "n_residues": 1115,
+      "chain_sizes": {
+        "D": 351,
+        "A": 254,
+        "C": 256,
+        "B": 254
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "8YJR": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:05:12.320655+00:00",
+      "title": "Structure of the human endogenous PCNA-FEN1 complex - State D",
+      "method": "EM",
+      "resolution_angstrom": 3.51,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2024-12-04T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\8YJR.pdb",
+      "raw_sha256": "5c83b5fef7fab1b8512f93a5fa40caa7ff956fe4b40445d1cf970af3bdeefa75",
+      "clean_path": "data\\processed\\8YJR_clean.pdb",
+      "n_residues": 1113,
+      "chain_sizes": {
+        "B": 253,
+        "C": 255,
+        "D": 352,
+        "A": 253
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "8YJS": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:05:16.402005+00:00",
+      "title": "Structure of the human endogenous PCNA-FEN1 complex - State E",
+      "method": "EM",
+      "resolution_angstrom": 3.55,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2024-12-04T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\8YJS.pdb",
+      "raw_sha256": "72538c6deb72adad60ffb95819bbc40337efe9f6bd9c7d497177867e40af8a5f",
+      "clean_path": "data\\processed\\8YJS_clean.pdb",
+      "n_residues": 1111,
+      "chain_sizes": {
+        "C": 254,
+        "D": 351,
+        "B": 253,
+        "A": 253
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "8YJU": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:05:19.844333+00:00",
+      "title": "Structure of the human endogenous PCNA-FEN1 complex - State F",
+      "method": "EM",
+      "resolution_angstrom": 3.78,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2024-12-04T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\8YJU.pdb",
+      "raw_sha256": "c75cc79200c762a34dded86aa1fee3aa2e4ef4dd3e60cffda1df8df5ba251963",
+      "clean_path": "data\\processed\\8YJU_clean.pdb",
+      "n_residues": 1111,
+      "chain_sizes": {
+        "B": 254,
+        "A": 253,
+        "C": 253,
+        "D": 351
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "8YJV": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:05:23.088649+00:00",
+      "title": "Structure of the human endogenous PCNA-FEN1 complex - State G",
+      "method": "EM",
+      "resolution_angstrom": 3.51,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2024-12-04T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\8YJV.pdb",
+      "raw_sha256": "1ec542f79deafdaa612b5360375e3d3ae6b271d77258e0a710285fd87395e4de",
+      "clean_path": "data\\processed\\8YJV_clean.pdb",
+      "n_residues": 1111,
+      "chain_sizes": {
+        "C": 253,
+        "D": 353,
+        "A": 253,
+        "B": 252
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "8YJW": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:05:30.566628+00:00",
+      "title": "Structure of the human endogenous PCNA-FEN1 complex - State H",
+      "method": "EM",
+      "resolution_angstrom": 3.55,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2024-12-04T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\8YJW.pdb",
+      "raw_sha256": "3b1a53ae08d2f5374e85831adec5a91671fab94705b38ab82919dad71662a322",
+      "clean_path": "data\\processed\\8YJW_clean.pdb",
+      "n_residues": 1116,
+      "chain_sizes": {
+        "B": 254,
+        "C": 256,
+        "D": 352,
+        "A": 254
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "8YJZ": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:05:34.453061+00:00",
+      "title": "Structure of the human endogenous PCNA-FEN1-RNase H2 complex - State D",
+      "method": "EM",
+      "resolution_angstrom": 5.15,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2024-12-04T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\8YJZ.pdb",
+      "raw_sha256": "5e0599b5c6cb4370ac0e1a2c711a26bc910c0864337696953f1c17d37f84084d",
+      "clean_path": "data\\processed\\8YJZ_clean.pdb",
+      "n_residues": 1744,
+      "chain_sizes": {
+        "B": 257,
+        "D": 354,
+        "H": 299,
+        "G": 196,
+        "I": 125,
+        "C": 257,
+        "A": 256
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C",
+        "H"
+      ],
+      "n_pcna_length_chains": 4,
+      "assembly_warning": null
+    },
+    "8ZWO": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:05:39.838587+00:00",
+      "title": "Structure of CTF18-PCNA with ATP",
+      "method": "EM",
+      "resolution_angstrom": 2.99,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "7",
+        "8"
+      ],
+      "release_date": "2025-06-18T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\8ZWO.pdb",
+      "raw_sha256": "c880b74d7117dfe2b0c1d81297b620cabea0f5f4fdb4f0a3d8ffea900d17ad92",
+      "clean_path": "data\\processed\\8ZWO_clean.pdb",
+      "n_residues": 2504,
+      "chain_sizes": {
+        "A": 461,
+        "B": 316,
+        "C": 318,
+        "D": 297,
+        "E": 345,
+        "F": 254,
+        "G": 257,
+        "H": 256
+      },
+      "pcna_length_chains": [
+        "D",
+        "F",
+        "G",
+        "H"
+      ],
+      "n_pcna_length_chains": 4,
+      "assembly_warning": null
+    },
+    "9B8S": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:05:47.411588+00:00",
+      "title": "Human polymerase epsilon bound to PCNA and DNA in the nucleotide exchange state",
+      "method": "EM",
+      "resolution_angstrom": 5.01,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "5"
+      ],
+      "release_date": "2024-09-11T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\9B8S.pdb",
+      "raw_sha256": "9b555dd54ebf46139ecf57960715c3928a6a0564f78aa75ff306d9373cc50931",
+      "clean_path": "data\\processed\\9B8S_clean.pdb",
+      "n_residues": 1928,
+      "chain_sizes": {
+        "A": 1145,
+        "B": 261,
+        "C": 261,
+        "D": 261
+      },
+      "pcna_length_chains": [
+        "B",
+        "C",
+        "D"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "9B8T": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:05:53.565513+00:00",
+      "flag": "CHAIN_ASSIGNMENT_HAZARD",
+      "flag_note": "chain A is DNA pol epsilon; PCNA is chains B/C/D",
+      "title": "Human polymerase epsilon bound to PCNA and DNA in the nucleotide bound state",
+      "method": "EM",
+      "resolution_angstrom": 2.95,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "5",
+        "6",
+        "7"
+      ],
+      "release_date": "2024-09-11T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\9B8T.pdb",
+      "raw_sha256": "4b7f550b578aa8a4940b930572a40a81bb5b5471e6f22661c5350834199ebea4",
+      "clean_path": "data\\processed\\9B8T_clean.pdb",
+      "n_residues": 1929,
+      "chain_sizes": {
+        "A": 1146,
+        "B": 261,
+        "C": 261,
+        "D": 261
+      },
+      "pcna_length_chains": [
+        "B",
+        "C",
+        "D"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "9CG4": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:05:59.039850+00:00",
+      "title": "Cryo-EM structure of FAN1, PCNA and DNA substrate with (CAG)2 extrusion in intermediate state",
+      "method": "EM",
+      "resolution_angstrom": 3.37,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2025-02-19T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\9CG4.pdb",
+      "raw_sha256": "b61183d12f7c3873c6c4f4caed9e0dd8e2f2fff3b8ada10db8e138d62363bee2",
+      "clean_path": "data\\processed\\9CG4_clean.pdb",
+      "n_residues": 966,
+      "chain_sizes": {
+        "B": 261,
+        "C": 261,
+        "D": 261,
+        "E": 183
+      },
+      "pcna_length_chains": [
+        "B",
+        "C",
+        "D"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "9CHM": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:06:01.612192+00:00",
+      "title": "Cryo-EM structure of FAN1 R507H and PCNA in intermediate state",
+      "method": "EM",
+      "resolution_angstrom": 3.47,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2025-02-19T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\9CHM.pdb",
+      "raw_sha256": "2c6386b6701167859953827e5efda53d211c349202a83baf8b68890ecc7a64d6",
+      "clean_path": "data\\processed\\9CHM_clean.pdb",
+      "n_residues": 967,
+      "chain_sizes": {
+        "E": 184,
+        "B": 261,
+        "C": 261,
+        "D": 261
+      },
+      "pcna_length_chains": [
+        "B",
+        "C",
+        "D"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "9CL7": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:06:04.050314+00:00",
+      "title": "Cryo-EM structure of FAN1-PCNA-DNA in final state",
+      "method": "EM",
+      "resolution_angstrom": 3.83,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2025-02-19T00:00:00.000+00:00",
+      "source_format": "mmcif_converted",
+      "raw_path": "data\\raw\\9CL7.pdb",
+      "raw_sha256": "594859dced989b46ad2b2280bc533eb73b6f7bf44c415764c456597b571237f0",
+      "cif_path": "data\\raw_intake\\pcna_expanded_2026_12\\mmcif\\9CL7.cif",
+      "clean_path": "data\\processed\\9CL7_clean.pdb",
+      "n_residues": 1395,
+      "chain_sizes": {
+        "B": 261,
+        "C": 261,
+        "D": 261,
+        "E": 612
+      },
+      "pcna_length_chains": [
+        "B",
+        "C",
+        "D"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "9CMA": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:06:07.793684+00:00",
+      "title": "Cryo-EM structure of FAN1 R507H-PCNA-DNA in final state",
+      "method": "EM",
+      "resolution_angstrom": 3.97,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2025-02-19T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\9CMA.pdb",
+      "raw_sha256": "43177aae346e6cb1173b675e8e286ec37c286947186996c8ac6591c7653617cf",
+      "clean_path": "data\\processed\\9CMA_clean.pdb",
+      "n_residues": 1397,
+      "chain_sizes": {
+        "A": 614,
+        "B": 261,
+        "C": 261,
+        "D": 261
+      },
+      "pcna_length_chains": [
+        "B",
+        "C",
+        "D"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "9EOA": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:06:10.688921+00:00",
+      "title": "Cryo_EM structure of human FAN1 in complex with 5' flap DNA substrate and PCNA",
+      "method": "EM",
+      "resolution_angstrom": 3.27,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2025-01-29T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\9EOA.pdb",
+      "raw_sha256": "3ee7e6585953253e40eb9da0ad1cdd160bb95c83b4a2dae059129b6dae2397df",
+      "clean_path": "data\\processed\\9EOA_clean.pdb",
+      "n_residues": 1337,
+      "chain_sizes": {
+        "A": 592,
+        "F": 256,
+        "G": 253,
+        "H": 236
+      },
+      "pcna_length_chains": [
+        "F",
+        "G",
+        "H"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "9F6D": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:06:14.289417+00:00",
+      "title": "Human DNA polymerase epsilon bound to DNA and PCNA (open conformation)",
+      "method": "EM",
+      "resolution_angstrom": 3.6,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "5",
+        "6",
+        "7"
+      ],
+      "release_date": "2024-08-07T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\9F6D.pdb",
+      "raw_sha256": "2e6f6deeb103876b869bdb0dc429445ba3de827a4658c449e69777b83d38bcdc",
+      "clean_path": "data\\processed\\9F6D_clean.pdb",
+      "n_residues": 1918,
+      "chain_sizes": {
+        "A": 1140,
+        "B": 261,
+        "C": 258,
+        "D": 259
+      },
+      "pcna_length_chains": [
+        "B",
+        "C",
+        "D"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "9F6E": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:06:18.680442+00:00",
+      "title": "Human DNA polymerase epsilon bound to DNA and PCNA (ajar conformation)",
+      "method": "EM",
+      "resolution_angstrom": 3.74,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "5",
+        "6"
+      ],
+      "release_date": "2024-08-07T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\9F6E.pdb",
+      "raw_sha256": "aa88ead085f1b734d433bcc3cad33eda17efe186246cee20a477a84c339999cb",
+      "clean_path": "data\\processed\\9F6E_clean.pdb",
+      "n_residues": 1918,
+      "chain_sizes": {
+        "A": 1140,
+        "B": 261,
+        "C": 258,
+        "D": 259
+      },
+      "pcna_length_chains": [
+        "B",
+        "C",
+        "D"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "9F6F": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:06:22.832577+00:00",
+      "title": "Human DNA polymerase epsilon bound to DNA and PCNA (closed conformation)",
+      "method": "EM",
+      "resolution_angstrom": 3.75,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "5",
+        "6"
+      ],
+      "release_date": "2024-08-07T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\9F6F.pdb",
+      "raw_sha256": "7750a903dfd7e5e058958cb740ef94f50054634a4a904ff36243e949687b1d3c",
+      "clean_path": "data\\processed\\9F6F_clean.pdb",
+      "n_residues": 1918,
+      "chain_sizes": {
+        "A": 1140,
+        "B": 261,
+        "C": 258,
+        "D": 259
+      },
+      "pcna_length_chains": [
+        "B",
+        "C",
+        "D"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "9GY0": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:06:26.548403+00:00",
+      "title": "Cryo_EM structure of human FAN1 R507H mutant in complex with 5' flap DNA substrate and PCNA",
+      "method": "EM",
+      "resolution_angstrom": 3.42,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "6"
+      ],
+      "release_date": "2025-01-29T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\9GY0.pdb",
+      "raw_sha256": "f9e5b27c742f6601be81f2e3f9524e6809c1d69b0199af6e641316417bee9b0d",
+      "clean_path": "data\\processed\\9GY0_clean.pdb",
+      "n_residues": 1339,
+      "chain_sizes": {
+        "A": 596,
+        "E": 255,
+        "F": 235,
+        "G": 253
+      },
+      "pcna_length_chains": [
+        "E",
+        "F",
+        "G"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "9IIN": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:06:29.340426+00:00",
+      "title": "Structure of CTF18-PCNA with ATP and Mg2+",
+      "method": "EM",
+      "resolution_angstrom": 3.2,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "7",
+        "8",
+        "9"
+      ],
+      "release_date": "2025-06-25T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\9IIN.pdb",
+      "raw_sha256": "4eadb3530c5420515784b7c08e794e6a32b9c8d8f039d7b38c9fd5759d23b064",
+      "clean_path": "data\\processed\\9IIN_clean.pdb",
+      "n_residues": 2504,
+      "chain_sizes": {
+        "A": 461,
+        "B": 316,
+        "C": 318,
+        "D": 297,
+        "E": 345,
+        "F": 254,
+        "G": 257,
+        "H": 256
+      },
+      "pcna_length_chains": [
+        "D",
+        "F",
+        "G",
+        "H"
+      ],
+      "n_pcna_length_chains": 4,
+      "assembly_warning": null
+    },
+    "9N3L": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:06:33.667831+00:00",
+      "title": "Co-crystal structure of PCNA bound to HSP90alpha inhibitor, SNX2112",
+      "method": "X-ray",
+      "resolution_angstrom": 1.9,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "2",
+        "3",
+        "4"
+      ],
+      "release_date": "2026-02-25T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\9N3L.pdb",
+      "raw_sha256": "0ff8835bf168d25ed7640ecda4d77d83151b75b4baf898dc4944bda08d2af416",
+      "clean_path": "data\\processed\\9N3L_clean.pdb",
+      "n_residues": 246,
+      "chain_sizes": {
+        "A": 246
+      },
+      "pcna_length_chains": [
+        "A"
+      ],
+      "n_pcna_length_chains": 1,
+      "assembly_warning": "single PCNA chain in the deposited file: a two-subunit interface pocket such as the AOH1996 site cannot exist here"
+    },
+    "9NE6": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:06:34.655565+00:00",
+      "title": "Human polymerase epsilon bound to PCNA and DNA with an in-situ-generated mismatch in the mismatch-editing state",
+      "method": "EM",
+      "resolution_angstrom": 3.11,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "5"
+      ],
+      "release_date": "2025-06-04T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\9NE6.pdb",
+      "raw_sha256": "9c19fe34a6c8be7540b04777c62e1835b5e554eeaeb12d1ebb96df1791b8411f",
+      "clean_path": "data\\processed\\9NE6_clean.pdb",
+      "n_residues": 1923,
+      "chain_sizes": {
+        "A": 1140,
+        "B": 261,
+        "C": 261,
+        "D": 261
+      },
+      "pcna_length_chains": [
+        "B",
+        "C",
+        "D"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "9NE7": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:06:38.431122+00:00",
+      "title": "Human polymerase epsilon bound to PCNA and DNA with an in-situ-generated mismatch in the Pol-backtracking state",
+      "method": "EM",
+      "resolution_angstrom": 3.53,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "5"
+      ],
+      "release_date": "2025-06-04T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\9NE7.pdb",
+      "raw_sha256": "8ac954f68d00d33e2ae0dadad5ddeaf528435159c8299548acfa8ce6b14b7579",
+      "clean_path": "data\\processed\\9NE7_clean.pdb",
+      "n_residues": 1921,
+      "chain_sizes": {
+        "A": 1138,
+        "B": 261,
+        "C": 261,
+        "D": 261
+      },
+      "pcna_length_chains": [
+        "B",
+        "C",
+        "D"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "9NE8": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:06:42.511641+00:00",
+      "title": "Human polymerase epsilon bound to PCNA and DNA with an in-situ-generated mismatch in the mismatch-locking state",
+      "method": "EM",
+      "resolution_angstrom": 3.6,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "5"
+      ],
+      "release_date": "2025-06-04T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\9NE8.pdb",
+      "raw_sha256": "f8024794246c0ce2c2a109583420be8ad4cf0b830c0b7236b8ecc503e4ea1d2f",
+      "clean_path": "data\\processed\\9NE8_clean.pdb",
+      "n_residues": 1921,
+      "chain_sizes": {
+        "A": 1138,
+        "B": 261,
+        "C": 261,
+        "D": 261
+      },
+      "pcna_length_chains": [
+        "B",
+        "C",
+        "D"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "9NE9": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:06:46.113724+00:00",
+      "title": "Human polymerase epsilon bound to PCNA and DNA with a pre-existing mismatch in the blocked conformation I",
+      "method": "EM",
+      "resolution_angstrom": 3.88,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "5",
+        "6"
+      ],
+      "release_date": "2025-06-04T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\9NE9.pdb",
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "clean_path": "data\\processed\\9NE9_clean.pdb",
+      "n_residues": 1935,
+      "chain_sizes": {
+        "A": 1152,
+        "B": 261,
+        "C": 261,
+        "D": 261
+      },
+      "pcna_length_chains": [
+        "B",
+        "C",
+        "D"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "9NEA": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:06:49.721842+00:00",
+      "title": "Human polymerase epsilon bound to PCNA and DNA with a pre-existing mismatch in the blocked conformation II",
+      "method": "EM",
+      "resolution_angstrom": 3.81,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "5",
+        "6"
+      ],
+      "release_date": "2025-06-04T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\9NEA.pdb",
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "clean_path": "data\\processed\\9NEA_clean.pdb",
+      "n_residues": 1936,
+      "chain_sizes": {
+        "A": 1153,
+        "B": 261,
+        "C": 261,
+        "D": 261
+      },
+      "pcna_length_chains": [
+        "B",
+        "C",
+        "D"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "9O6R": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:06:53.347853+00:00",
+      "title": "Co-crystal structure of caPCNA bound to the AOH1996 derivative, AOH2.29-LE",
+      "method": "X-ray",
+      "resolution_angstrom": 2.87,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "2",
+        "3"
+      ],
+      "release_date": "2026-07-15T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\9O6R.pdb",
+      "raw_sha256": "9aed376ea101320f148523463a68b551d0a0407c41586dd7e9b1cf4c8e655ad6",
+      "clean_path": "data\\processed\\9O6R_clean.pdb",
+      "n_residues": 966,
+      "chain_sizes": {
+        "A": 242,
+        "B": 241,
+        "C": 241,
+        "D": 242
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "n_pcna_length_chains": 4,
+      "assembly_warning": null
+    },
+    "9SRI": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:06:55.633151+00:00",
+      "title": "Human DNA polymerase epsilon bound to DNA blunt end",
+      "method": "EM",
+      "resolution_angstrom": 3.3,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "5"
+      ],
+      "release_date": "2026-03-18T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\9SRI.pdb",
+      "raw_sha256": "937a79c907576eece9b7228a921d71f320f33d788a32ee1aaf5df053fd52cfb9",
+      "clean_path": "data\\processed\\9SRI_clean.pdb",
+      "n_residues": 1918,
+      "chain_sizes": {
+        "A": 1140,
+        "B": 261,
+        "C": 258,
+        "D": 259
+      },
+      "pcna_length_chains": [
+        "B",
+        "C",
+        "D"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "9T03": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:06:59.338631+00:00",
+      "title": "Human PCNA in complex with a anti-PCNA DNA aptamer",
+      "method": "EM",
+      "resolution_angstrom": 2.79,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2026-10-28T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\9T03.pdb",
+      "raw_sha256": "44195b0a6eb092c8919c298099b9ecafa3569fd85e61fc2b8f370fa5b02bdee6",
+      "clean_path": "data\\processed\\9T03_clean.pdb",
+      "n_residues": 768,
+      "chain_sizes": {
+        "A": 256,
+        "B": 256,
+        "C": 256
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    },
+    "9UIQ": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:07:01.011240+00:00",
+      "title": "Structure of CTF18-PCNA with ATP",
+      "method": "EM",
+      "resolution_angstrom": 3.2,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [
+        "7",
+        "8",
+        "9"
+      ],
+      "release_date": "2026-02-25T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\9UIQ.pdb",
+      "raw_sha256": "0ffbd2ddaaac9209e3c78d2c0d28757ce030449b6dab3d5e33903101a9971d45",
+      "clean_path": "data\\processed\\9UIQ_clean.pdb",
+      "n_residues": 2504,
+      "chain_sizes": {
+        "A": 461,
+        "B": 316,
+        "C": 318,
+        "D": 297,
+        "E": 345,
+        "F": 254,
+        "G": 257,
+        "H": 256
+      },
+      "pcna_length_chains": [
+        "D",
+        "F",
+        "G",
+        "H"
+      ],
+      "n_pcna_length_chains": 4,
+      "assembly_warning": null
+    },
+    "9VGW": {
+      "tier": "tier1_human",
+      "fetched_at": "2026-12-13T15:07:05.676099+00:00",
+      "title": "Crystal structure of human PCNA in complex with REV1 PIP-box",
+      "method": "X-ray",
+      "resolution_angstrom": 2.7,
+      "deposited_polymer_entity_count": null,
+      "deposited_model_count": 1,
+      "nonpolymer_entity_ids": [],
+      "release_date": "2025-09-10T00:00:00.000+00:00",
+      "source_format": "pdb",
+      "raw_path": "data\\raw\\9VGW.pdb",
+      "raw_sha256": "478cffc27fea09d65fdd2bcee104b662442a2df39e48ffeb8865f717a33b8cf5",
+      "clean_path": "data\\processed\\9VGW_clean.pdb",
+      "n_residues": 767,
+      "chain_sizes": {
+        "A": 247,
+        "B": 242,
+        "C": 248,
+        "X": 11,
+        "Y": 10,
+        "Z": 9
+      },
+      "pcna_length_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "n_pcna_length_chains": 3,
+      "assembly_warning": null
+    }
+  },
+  "n_structures": 104,
+  "n_failures": 2,
+  "failures": [
+    "8UI7: parse failed: Empty file.",
+    "8UMW: mmCIF->PDB conversion failed: invalid vector subscript"
+  ]
+}

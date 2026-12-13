@@ -1,0 +1,3568 @@
+{
+  "created_at": "2026-12-13T15:07:35.711805+00:00",
+  "purpose": "three-seed PocketGNNXL residue scoring over the expanded PCNA set",
+  "claim_status": "residue-level prioritization only; not pocket detection, not evidence of cryptic opening",
+  "crawl_manifest": "data\\raw_intake\\pcna_expanded_2026_12\\pcna_expanded_manifest.json",
+  "crawl_manifest_sha256": "efb92837f99ad893d1b53d534187b8cc4b634e19396e71e8ba03bd3a03550199",
+  "seeds": {
+    "42": {
+      "path": "artifacts\\go_prep\\seed_42\\best.ckpt",
+      "sha256": "03d01eba42eb7f6da01c0147dea434b1e1797bd2302e8a178d6bbd9b19526ce5",
+      "sha256_matches_recorded": true,
+      "mtime_iso": "2026-08-16T22:09:51.697551",
+      "mtime_after_virtual_node_fix": true,
+      "recorded_meta": {
+        "seed": 42,
+        "epoch": 7,
+        "auroc_B": 0.9957561728395061,
+        "fp_apo_pct": 100.0,
+        "val_criterion": "chain-B AUROC",
+        "pretrain_ckpt": "/Users/rishiborra/Desktop/GNN_PCNA/checkpoints/pcna/best_pcna_v3.ckpt",
+        "out_ckpt": "artifacts/go_prep/seed_42/best.ckpt",
+        "sha256": "03d01eba42eb7f6da01c0147dea434b1e1797bd2302e8a178d6bbd9b19526ce5",
+        "written_utc": "2026-08-14T18:34:25.147331Z"
+      },
+      "virtual_node_fix_caveat": "mtime postdates commit 84c6aaa but mtime is not proof of training lineage; whether these weights were trained with the per-graph global_mean_pool fix is an open provenance item (see LITERATURE_REVIEW_AND_POCKET_GAP_2026-08-26 section 4.7)"
+    },
+    "43": {
+      "path": "artifacts\\go_prep\\seed_43\\best.ckpt",
+      "sha256": "7f145d6f54d03744f71c0224df4f170ad4aab388387e242234ebffda1acae17b",
+      "sha256_matches_recorded": true,
+      "mtime_iso": "2026-08-16T22:09:52.005530",
+      "mtime_after_virtual_node_fix": true,
+      "recorded_meta": {
+        "seed": 43,
+        "epoch": 32,
+        "auroc_B": 0.9934413580246914,
+        "fp_apo_pct": 91.66666666666666,
+        "val_criterion": "chain-B AUROC",
+        "pretrain_ckpt": "/Users/rishiborra/Desktop/GNN_PCNA/checkpoints/pcna/best_pcna_v3.ckpt",
+        "out_ckpt": "artifacts/go_prep/seed_43/best.ckpt",
+        "sha256": "7f145d6f54d03744f71c0224df4f170ad4aab388387e242234ebffda1acae17b",
+        "written_utc": "2026-08-14T18:35:08.389788Z"
+      },
+      "virtual_node_fix_caveat": "mtime postdates commit 84c6aaa but mtime is not proof of training lineage; whether these weights were trained with the per-graph global_mean_pool fix is an open provenance item (see LITERATURE_REVIEW_AND_POCKET_GAP_2026-08-26 section 4.7)"
+    },
+    "44": {
+      "path": "artifacts\\go_prep\\seed_44\\best.ckpt",
+      "sha256": "0a739dec47248651499942207b82139e5dea8bebfafe5ed50aabcbbdfd6aa3f6",
+      "sha256_matches_recorded": true,
+      "mtime_iso": "2026-08-16T22:09:52.293443",
+      "mtime_after_virtual_node_fix": true,
+      "recorded_meta": {
+        "seed": 44,
+        "epoch": 31,
+        "auroc_B": 0.9959490740740741,
+        "fp_apo_pct": 22.916666666666664,
+        "val_criterion": "chain-B AUROC",
+        "pretrain_ckpt": "/Users/rishiborra/Desktop/GNN_PCNA/checkpoints/pcna/best_pcna_v3.ckpt",
+        "out_ckpt": "artifacts/go_prep/seed_44/best.ckpt",
+        "sha256": "0a739dec47248651499942207b82139e5dea8bebfafe5ed50aabcbbdfd6aa3f6",
+        "written_utc": "2026-08-14T18:35:49.931526Z"
+      },
+      "virtual_node_fix_caveat": "mtime postdates commit 84c6aaa but mtime is not proof of training lineage; whether these weights were trained with the per-graph global_mean_pool fix is an open provenance item (see LITERATURE_REVIEW_AND_POCKET_GAP_2026-08-26 section 4.7)"
+    }
+  },
+  "esm_model": "facebook/esm2_t12_35M_UR50D",
+  "esm_cache": "data\\esm_features_expanded",
+  "structures": {
+    "1AXC": {
+      "tier": "tier1_human",
+      "flag": "NOT_APO",
+      "flag_note": "PCNA-p21 peptide complex; not apo. True apo reference is 1W60",
+      "resolution_angstrom": 2.6,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "1998-01-28T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 804,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.35920199751853943,
+          "score_max": 0.711778461933136,
+          "score_std": 0.10633533447980881
+        },
+        "43": {
+          "score_mean": 0.2374504953622818,
+          "score_max": 0.6971650719642639,
+          "score_std": 0.13524961471557617
+        },
+        "44": {
+          "score_mean": 0.24788393080234528,
+          "score_max": 0.42608559131622314,
+          "score_std": 0.05556134134531021
+        }
+      }
+    },
+    "1U76": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.6,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2004-12-14T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 795,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.36301615834236145,
+          "score_max": 0.7003968954086304,
+          "score_std": 0.10702991485595703
+        },
+        "43": {
+          "score_mean": 0.24722449481487274,
+          "score_max": 0.7319759130477905,
+          "score_std": 0.1449251025915146
+        },
+        "44": {
+          "score_mean": 0.2550465762615204,
+          "score_max": 0.4413851499557495,
+          "score_std": 0.061092570424079895
+        }
+      }
+    },
+    "1U7B": {
+      "tier": "tier1_human",
+      "assembly_warning": "single PCNA chain in the deposited file: a two-subunit interface pocket such as the AOH1996 site cannot exist here",
+      "resolution_angstrom": 1.88,
+      "method": "X-ray",
+      "n_pcna_length_chains": 1,
+      "release_date": "2004-12-14T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 264,
+      "chains": [
+        "A",
+        "B"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3659840226173401,
+          "score_max": 0.7022988200187683,
+          "score_std": 0.11457646638154984
+        },
+        "43": {
+          "score_mean": 0.2366379201412201,
+          "score_max": 0.6412839889526367,
+          "score_std": 0.13396450877189636
+        },
+        "44": {
+          "score_mean": 0.2553427517414093,
+          "score_max": 0.4286103844642639,
+          "score_std": 0.061375539749860764
+        }
+      }
+    },
+    "1UL1": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.9,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2005-03-01T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1743,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.28455644845962524,
+          "score_max": 0.7138890027999878,
+          "score_std": 0.12265638262033463
+        },
+        "43": {
+          "score_mean": 0.2586698532104492,
+          "score_max": 0.8008929491043091,
+          "score_std": 0.15806689858436584
+        },
+        "44": {
+          "score_mean": 0.23232245445251465,
+          "score_max": 0.4276456832885742,
+          "score_std": 0.05214088782668114
+        }
+      }
+    },
+    "1VYJ": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.8,
+      "method": "X-ray",
+      "n_pcna_length_chains": 6,
+      "release_date": "2005-01-13T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1641,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3588075637817383,
+          "score_max": 0.6957735419273376,
+          "score_std": 0.10109847038984299
+        },
+        "43": {
+          "score_mean": 0.23904359340667725,
+          "score_max": 0.7030482888221741,
+          "score_std": 0.13241976499557495
+        },
+        "44": {
+          "score_mean": 0.2521718144416809,
+          "score_max": 0.4310304522514343,
+          "score_std": 0.05775121971964836
+        }
+      }
+    },
+    "1VYM": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.3,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2005-01-13T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 765,
+      "chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3604210615158081,
+          "score_max": 0.7080939412117004,
+          "score_std": 0.11223548650741577
+        },
+        "43": {
+          "score_mean": 0.24272114038467407,
+          "score_max": 0.6908954977989197,
+          "score_std": 0.13941983878612518
+        },
+        "44": {
+          "score_mean": 0.25347062945365906,
+          "score_max": 0.4334810972213745,
+          "score_std": 0.0590163990855217
+        }
+      }
+    },
+    "1W60": {
+      "tier": "tier1_human",
+      "flag": "APO_REFERENCE",
+      "flag_note": "native human PCNA; the project's apo reference",
+      "assembly_warning": "two PCNA chains: one ring interface present, ring incomplete; interface results are interpretable, ring-wide ones are not",
+      "resolution_angstrom": 3.15,
+      "method": "X-ray",
+      "n_pcna_length_chains": 2,
+      "release_date": "2005-01-13T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 510,
+      "chains": [
+        "A",
+        "B"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.36510589718818665,
+          "score_max": 0.7122820019721985,
+          "score_std": 0.11620353907346725
+        },
+        "43": {
+          "score_mean": 0.24546372890472412,
+          "score_max": 0.6272638440132141,
+          "score_std": 0.13710813224315643
+        },
+        "44": {
+          "score_mean": 0.25768983364105225,
+          "score_max": 0.42295512557029724,
+          "score_std": 0.0612645298242569
+        }
+      }
+    },
+    "2ZVK": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.7,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2009-02-10T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 777,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "U",
+        "V",
+        "W"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3596456050872803,
+          "score_max": 0.7041056752204895,
+          "score_std": 0.11224065721035004
+        },
+        "43": {
+          "score_mean": 0.23749983310699463,
+          "score_max": 0.7184788584709167,
+          "score_std": 0.14180760085582733
+        },
+        "44": {
+          "score_mean": 0.2506493628025055,
+          "score_max": 0.4424798786640167,
+          "score_std": 0.058764878660440445
+        }
+      }
+    },
+    "2ZVL": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.5,
+      "method": "X-ray",
+      "n_pcna_length_chains": 6,
+      "release_date": "2009-02-10T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1543,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3574332594871521,
+          "score_max": 0.6893652081489563,
+          "score_std": 0.10853197425603867
+        },
+        "43": {
+          "score_mean": 0.24158965051174164,
+          "score_max": 0.7444495558738708,
+          "score_std": 0.14577730000019073
+        },
+        "44": {
+          "score_mean": 0.24881508946418762,
+          "score_max": 0.47144681215286255,
+          "score_std": 0.05770931392908096
+        }
+      }
+    },
+    "2ZVM": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.3,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2009-02-10T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 776,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "U",
+        "V",
+        "W"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3605824410915375,
+          "score_max": 0.6869106888771057,
+          "score_std": 0.10948163270950317
+        },
+        "43": {
+          "score_mean": 0.24325715005397797,
+          "score_max": 0.7217715978622437,
+          "score_std": 0.1430657058954239
+        },
+        "44": {
+          "score_mean": 0.2503967881202698,
+          "score_max": 0.4446941912174225,
+          "score_std": 0.05806940793991089
+        }
+      }
+    },
+    "3JA9": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 22.0,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2015-12-09T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 765,
+      "chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.36042946577072144,
+          "score_max": 0.708168625831604,
+          "score_std": 0.11223439127206802
+        },
+        "43": {
+          "score_mean": 0.24273252487182617,
+          "score_max": 0.6908710598945618,
+          "score_std": 0.13941656053066254
+        },
+        "44": {
+          "score_mean": 0.2534691393375397,
+          "score_max": 0.4334706962108612,
+          "score_std": 0.05901160091161728
+        }
+      }
+    },
+    "3P87": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.99,
+      "method": "X-ray",
+      "n_pcna_length_chains": 6,
+      "release_date": "2011-02-02T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1539,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3608240485191345,
+          "score_max": 0.7082055807113647,
+          "score_std": 0.10780051350593567
+        },
+        "43": {
+          "score_mean": 0.2497418224811554,
+          "score_max": 0.7344076037406921,
+          "score_std": 0.1477859914302826
+        },
+        "44": {
+          "score_mean": 0.2527419626712799,
+          "score_max": 0.445067435503006,
+          "score_std": 0.05849594250321388
+        }
+      }
+    },
+    "3TBL": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.903,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2012-05-23T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 897,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3546468913555145,
+          "score_max": 0.704241931438446,
+          "score_std": 0.11044088751077652
+        },
+        "43": {
+          "score_mean": 0.2614955008029938,
+          "score_max": 0.7579159140586853,
+          "score_std": 0.15610270202159882
+        },
+        "44": {
+          "score_mean": 0.25320351123809814,
+          "score_max": 0.43594276905059814,
+          "score_std": 0.06095822528004646
+        }
+      }
+    },
+    "3VKX": {
+      "tier": "tier1_human",
+      "assembly_warning": "single PCNA chain in the deposited file: a two-subunit interface pocket such as the AOH1996 site cannot exist here",
+      "resolution_angstrom": 2.1,
+      "method": "X-ray",
+      "n_pcna_length_chains": 1,
+      "release_date": "2012-03-14T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 248,
+      "chains": [
+        "A"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.36761415004730225,
+          "score_max": 0.6925179362297058,
+          "score_std": 0.12032192945480347
+        },
+        "43": {
+          "score_mean": 0.25579535961151123,
+          "score_max": 0.6798171401023865,
+          "score_std": 0.1534736454486847
+        },
+        "44": {
+          "score_mean": 0.2654161751270294,
+          "score_max": 0.4489181339740753,
+          "score_std": 0.06940141320228577
+        }
+      }
+    },
+    "3WGW": {
+      "tier": "tier1_human",
+      "assembly_warning": "two PCNA chains: one ring interface present, ring incomplete; interface results are interpretable, ring-wide ones are not",
+      "resolution_angstrom": 2.8,
+      "method": "X-ray",
+      "n_pcna_length_chains": 2,
+      "release_date": "2014-02-05T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 497,
+      "chains": [
+        "A",
+        "B"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3612445294857025,
+          "score_max": 0.6931670904159546,
+          "score_std": 0.11678408831357956
+        },
+        "43": {
+          "score_mean": 0.2412961721420288,
+          "score_max": 0.6886432766914368,
+          "score_std": 0.14402692019939423
+        },
+        "44": {
+          "score_mean": 0.2535600960254669,
+          "score_max": 0.4385890066623688,
+          "score_std": 0.06132827326655388
+        }
+      }
+    },
+    "4D2G": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.65,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2015-03-18T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 814,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3555695116519928,
+          "score_max": 0.6949923038482666,
+          "score_std": 0.10874809324741364
+        },
+        "43": {
+          "score_mean": 0.23613068461418152,
+          "score_max": 0.7034437656402588,
+          "score_std": 0.13766279816627502
+        },
+        "44": {
+          "score_mean": 0.25002455711364746,
+          "score_max": 0.4427078068256378,
+          "score_std": 0.056672874838113785
+        }
+      }
+    },
+    "4RJF": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.0072,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2015-08-26T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 814,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.35889795422554016,
+          "score_max": 0.6975119113922119,
+          "score_std": 0.10216982662677765
+        },
+        "43": {
+          "score_mean": 0.23469316959381104,
+          "score_max": 0.66927170753479,
+          "score_std": 0.1316414624452591
+        },
+        "44": {
+          "score_mean": 0.24926571547985077,
+          "score_max": 0.42396873235702515,
+          "score_std": 0.05540034919977188
+        }
+      }
+    },
+    "4ZTD": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.199,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2015-12-16T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 787,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3636871576309204,
+          "score_max": 0.707349419593811,
+          "score_std": 0.10998241603374481
+        },
+        "43": {
+          "score_mean": 0.24217146635055542,
+          "score_max": 0.7202983498573303,
+          "score_std": 0.135489821434021
+        },
+        "44": {
+          "score_mean": 0.25275200605392456,
+          "score_max": 0.4376260042190552,
+          "score_std": 0.05837462097406387
+        }
+      }
+    },
+    "5E0T": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.6653,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2016-04-20T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 753,
+      "chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.35859474539756775,
+          "score_max": 0.6936056613922119,
+          "score_std": 0.11455342918634415
+        },
+        "43": {
+          "score_mean": 0.24640828371047974,
+          "score_max": 0.7231765389442444,
+          "score_std": 0.15327690541744232
+        },
+        "44": {
+          "score_mean": 0.25433504581451416,
+          "score_max": 0.4456464350223541,
+          "score_std": 0.06258177012205124
+        }
+      }
+    },
+    "5E0U": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 1.93,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2016-04-20T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 820,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.35793569684028625,
+          "score_max": 0.7032652497291565,
+          "score_std": 0.10452309250831604
+        },
+        "43": {
+          "score_mean": 0.229888916015625,
+          "score_max": 0.6580604910850525,
+          "score_std": 0.12708167731761932
+        },
+        "44": {
+          "score_mean": 0.24710503220558167,
+          "score_max": 0.42470842599868774,
+          "score_std": 0.05404677614569664
+        }
+      }
+    },
+    "5E0V": {
+      "tier": "tier1_human",
+      "flag": "VARIANT_NOT_APO",
+      "flag_note": "PCNA S228I disease variant + FEN1 peptide; not apo WT (PMID 26688547)",
+      "assembly_warning": "two PCNA chains: one ring interface present, ring incomplete; interface results are interpretable, ring-wide ones are not",
+      "resolution_angstrom": 2.074,
+      "method": "X-ray",
+      "n_pcna_length_chains": 2,
+      "release_date": "2016-04-20T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 523,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.35955214500427246,
+          "score_max": 0.6920046806335449,
+          "score_std": 0.10943613201379776
+        },
+        "43": {
+          "score_mean": 0.23185259103775024,
+          "score_max": 0.6898831725120544,
+          "score_std": 0.13700436055660248
+        },
+        "44": {
+          "score_mean": 0.24936817586421967,
+          "score_max": 0.42863866686820984,
+          "score_std": 0.05768207088112831
+        }
+      }
+    },
+    "5IY4": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.945,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2016-06-08T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 790,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3611920177936554,
+          "score_max": 0.7102087736129761,
+          "score_std": 0.10751516371965408
+        },
+        "43": {
+          "score_mean": 0.24273739755153656,
+          "score_max": 0.7231216430664062,
+          "score_std": 0.14085079729557037
+        },
+        "44": {
+          "score_mean": 0.24957095086574554,
+          "score_max": 0.4306545555591583,
+          "score_std": 0.05625971034169197
+        }
+      }
+    },
+    "5MAV": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.575,
+      "method": "X-ray",
+      "n_pcna_length_chains": 6,
+      "release_date": "2017-08-02T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1574,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "K",
+        "L",
+        "M",
+        "N"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3612902760505676,
+          "score_max": 0.6984450221061707,
+          "score_std": 0.104910708963871
+        },
+        "43": {
+          "score_mean": 0.2460748255252838,
+          "score_max": 0.735969603061676,
+          "score_std": 0.14220643043518066
+        },
+        "44": {
+          "score_mean": 0.2504974603652954,
+          "score_max": 0.4385601282119751,
+          "score_std": 0.05711817368865013
+        }
+      }
+    },
+    "5MLO": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 1.96,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2017-06-28T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 797,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.35970714688301086,
+          "score_max": 0.7185197472572327,
+          "score_std": 0.10693617910146713
+        },
+        "43": {
+          "score_mean": 0.23827561736106873,
+          "score_max": 0.700684666633606,
+          "score_std": 0.13582131266593933
+        },
+        "44": {
+          "score_mean": 0.250809907913208,
+          "score_max": 0.4408322870731354,
+          "score_std": 0.057496681809425354
+        }
+      }
+    },
+    "5MLW": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.45,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2017-06-28T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 786,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.36142900586128235,
+          "score_max": 0.7035518288612366,
+          "score_std": 0.10627105087041855
+        },
+        "43": {
+          "score_mean": 0.24795839190483093,
+          "score_max": 0.7228484153747559,
+          "score_std": 0.14232659339904785
+        },
+        "44": {
+          "score_mean": 0.2537483870983124,
+          "score_max": 0.44218599796295166,
+          "score_std": 0.059443458914756775
+        }
+      }
+    },
+    "5MOM": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.27,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2017-01-25T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 748,
+      "chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3593415319919586,
+          "score_max": 0.694816529750824,
+          "score_std": 0.11595240980386734
+        },
+        "43": {
+          "score_mean": 0.24907712638378143,
+          "score_max": 0.7230133414268494,
+          "score_std": 0.15592624247074127
+        },
+        "44": {
+          "score_mean": 0.2555226981639862,
+          "score_max": 0.44661030173301697,
+          "score_std": 0.06417491286993027
+        }
+      }
+    },
+    "5YCO": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.199,
+      "method": "X-ray",
+      "n_pcna_length_chains": 4,
+      "release_date": "2017-11-15T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1014,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.35784146189689636,
+          "score_max": 0.6904098391532898,
+          "score_std": 0.11058218777179718
+        },
+        "43": {
+          "score_mean": 0.24788737297058105,
+          "score_max": 0.7297151684761047,
+          "score_std": 0.1467016637325287
+        },
+        "44": {
+          "score_mean": 0.2505646049976349,
+          "score_max": 0.43370887637138367,
+          "score_std": 0.05742070823907852
+        }
+      }
+    },
+    "5YD8": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.3,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2018-04-18T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 764,
+      "chains": [
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3545272648334503,
+          "score_max": 0.6612589359283447,
+          "score_std": 0.10360728949308395
+        },
+        "43": {
+          "score_mean": 0.24534977972507477,
+          "score_max": 0.6969872117042542,
+          "score_std": 0.14189742505550385
+        },
+        "44": {
+          "score_mean": 0.24910202622413635,
+          "score_max": 0.4160137474536896,
+          "score_std": 0.05692565068602562
+        }
+      }
+    },
+    "6CBI": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.75,
+      "method": "X-ray",
+      "n_pcna_length_chains": 6,
+      "release_date": "2018-07-04T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1535,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "H",
+        "I",
+        "J",
+        "K"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.36084461212158203,
+          "score_max": 0.711189866065979,
+          "score_std": 0.10955285280942917
+        },
+        "43": {
+          "score_mean": 0.24564236402511597,
+          "score_max": 0.7323691844940186,
+          "score_std": 0.1428583711385727
+        },
+        "44": {
+          "score_mean": 0.2518415153026581,
+          "score_max": 0.44012975692749023,
+          "score_std": 0.058659739792346954
+        }
+      }
+    },
+    "6EHT": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.2,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2018-08-08T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 802,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.35941335558891296,
+          "score_max": 0.7088935375213623,
+          "score_std": 0.11080022901296616
+        },
+        "43": {
+          "score_mean": 0.241774782538414,
+          "score_max": 0.714881956577301,
+          "score_std": 0.14314669370651245
+        },
+        "44": {
+          "score_mean": 0.2520498037338257,
+          "score_max": 0.46543264389038086,
+          "score_std": 0.06086212024092674
+        }
+      }
+    },
+    "6FCM": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.8,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2019-01-30T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 755,
+      "chains": [
+        "A",
+        "C",
+        "E"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.36348360776901245,
+          "score_max": 0.7170488238334656,
+          "score_std": 0.11460942775011063
+        },
+        "43": {
+          "score_mean": 0.2581917643547058,
+          "score_max": 0.7293651700019836,
+          "score_std": 0.15473103523254395
+        },
+        "44": {
+          "score_mean": 0.2580011487007141,
+          "score_max": 0.45118799805641174,
+          "score_std": 0.06346448510885239
+        }
+      }
+    },
+    "6FCN": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.22,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2019-01-30T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 755,
+      "chains": [
+        "A",
+        "C",
+        "E"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.36430367827415466,
+          "score_max": 0.692535400390625,
+          "score_std": 0.11186623573303223
+        },
+        "43": {
+          "score_mean": 0.2624959647655487,
+          "score_max": 0.7381489872932434,
+          "score_std": 0.15675459802150726
+        },
+        "44": {
+          "score_mean": 0.25895050168037415,
+          "score_max": 0.43813422322273254,
+          "score_std": 0.06367304921150208
+        }
+      }
+    },
+    "6GIS": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.82,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2018-05-30T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 744,
+      "chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3599245548248291,
+          "score_max": 0.7080516219139099,
+          "score_std": 0.1165454089641571
+        },
+        "43": {
+          "score_mean": 0.2499958574771881,
+          "score_max": 0.7310531735420227,
+          "score_std": 0.15701963007450104
+        },
+        "44": {
+          "score_mean": 0.2563772201538086,
+          "score_max": 0.7040091156959534,
+          "score_std": 0.07360214740037918
+        }
+      }
+    },
+    "6GWS": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.9,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2018-08-22T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 831,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.357344388961792,
+          "score_max": 0.6998090147972107,
+          "score_std": 0.10752878338098526
+        },
+        "43": {
+          "score_mean": 0.24155865609645844,
+          "score_max": 0.7194111347198486,
+          "score_std": 0.14010968804359436
+        },
+        "44": {
+          "score_mean": 0.2519168555736542,
+          "score_max": 0.4450587034225464,
+          "score_std": 0.05779540538787842
+        }
+      }
+    },
+    "6HVO": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.1,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2019-01-23T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 795,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3599732518196106,
+          "score_max": 0.6925448179244995,
+          "score_std": 0.107322096824646
+        },
+        "43": {
+          "score_mean": 0.23935623466968536,
+          "score_max": 0.7179881930351257,
+          "score_std": 0.13849712908267975
+        },
+        "44": {
+          "score_mean": 0.2506420314311981,
+          "score_max": 0.4487597346305847,
+          "score_std": 0.057661786675453186
+        }
+      }
+    },
+    "6K3A": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.3,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2019-06-26T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 762,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3642497956752777,
+          "score_max": 0.7071143388748169,
+          "score_std": 0.10866166651248932
+        },
+        "43": {
+          "score_mean": 0.25540125370025635,
+          "score_max": 0.7412881255149841,
+          "score_std": 0.14833781123161316
+        },
+        "44": {
+          "score_mean": 0.2589174509048462,
+          "score_max": 0.45195186138153076,
+          "score_std": 0.06340339034795761
+        }
+      }
+    },
+    "6QC0": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.5,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2019-01-23T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 797,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3638417422771454,
+          "score_max": 0.6990498304367065,
+          "score_std": 0.1049327626824379
+        },
+        "43": {
+          "score_mean": 0.2503983676433563,
+          "score_max": 0.7006743550300598,
+          "score_std": 0.13855332136154175
+        },
+        "44": {
+          "score_mean": 0.2561241090297699,
+          "score_max": 0.4322566092014313,
+          "score_std": 0.059361688792705536
+        }
+      }
+    },
+    "6QCG": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.4,
+      "method": "X-ray",
+      "n_pcna_length_chains": 6,
+      "release_date": "2019-01-23T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1578,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3607045114040375,
+          "score_max": 0.6975804567337036,
+          "score_std": 0.10362879931926727
+        },
+        "43": {
+          "score_mean": 0.24305479228496552,
+          "score_max": 0.7291062474250793,
+          "score_std": 0.13757599890232086
+        },
+        "44": {
+          "score_mean": 0.2507393956184387,
+          "score_max": 0.43386310338974,
+          "score_std": 0.05668492987751961
+        }
+      }
+    },
+    "6S1M": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 4.27,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2019-12-25T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 2399,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.2775442600250244,
+          "score_max": 0.7828634977340698,
+          "score_std": 0.12050625681877136
+        },
+        "43": {
+          "score_mean": 0.2346106618642807,
+          "score_max": 0.7906585931777954,
+          "score_std": 0.1486237645149231
+        },
+        "44": {
+          "score_mean": 0.23001690208911896,
+          "score_max": 0.48578932881355286,
+          "score_std": 0.049645718187093735
+        }
+      }
+    },
+    "6S1N": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 4.86,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2019-12-25T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 2399,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.2788860499858856,
+          "score_max": 0.7828061580657959,
+          "score_std": 0.12284635007381439
+        },
+        "43": {
+          "score_mean": 0.23813872039318085,
+          "score_max": 0.7937577962875366,
+          "score_std": 0.15113328397274017
+        },
+        "44": {
+          "score_mean": 0.23097091913223267,
+          "score_max": 0.48581114411354065,
+          "score_std": 0.050542108714580536
+        }
+      }
+    },
+    "6S1O": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 8.1,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2019-12-25T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 2399,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.278887540102005,
+          "score_max": 0.7827216982841492,
+          "score_std": 0.12296027690172195
+        },
+        "43": {
+          "score_mean": 0.23816914856433868,
+          "score_max": 0.7935803532600403,
+          "score_std": 0.15137991309165955
+        },
+        "44": {
+          "score_mean": 0.23097170889377594,
+          "score_max": 0.48565128445625305,
+          "score_std": 0.050642963498830795
+        }
+      }
+    },
+    "6TNY": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.08,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2019-12-18T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 2399,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.2790118157863617,
+          "score_max": 0.7827315926551819,
+          "score_std": 0.12270224094390869
+        },
+        "43": {
+          "score_mean": 0.23847109079360962,
+          "score_max": 0.794043242931366,
+          "score_std": 0.15106385946273804
+        },
+        "44": {
+          "score_mean": 0.23096558451652527,
+          "score_max": 0.48563867807388306,
+          "score_std": 0.05051732063293457
+        }
+      }
+    },
+    "6TNZ": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 4.05,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2019-12-18T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 2705,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.27237915992736816,
+          "score_max": 0.783805251121521,
+          "score_std": 0.12095602601766586
+        },
+        "43": {
+          "score_mean": 0.24109329283237457,
+          "score_max": 0.8007016181945801,
+          "score_std": 0.148982435464859
+        },
+        "44": {
+          "score_mean": 0.2290049046278,
+          "score_max": 0.4860478341579437,
+          "score_std": 0.049089446663856506
+        }
+      }
+    },
+    "6VVO": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.4,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2020-02-26T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 2493,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.26462042331695557,
+          "score_max": 0.8191335797309875,
+          "score_std": 0.13245165348052979
+        },
+        "43": {
+          "score_mean": 0.264703631401062,
+          "score_max": 0.8134196400642395,
+          "score_std": 0.15686097741127014
+        },
+        "44": {
+          "score_mean": 0.22098477184772491,
+          "score_max": 0.45462432503700256,
+          "score_std": 0.049080293625593185
+        }
+      }
+    },
+    "7EFA": {
+      "tier": "tier1_human",
+      "assembly_warning": "single PCNA chain in the deposited file: a two-subunit interface pocket such as the AOH1996 site cannot exist here",
+      "resolution_angstrom": 2.7,
+      "method": "X-ray",
+      "n_pcna_length_chains": 1,
+      "release_date": "2021-06-23T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 401,
+      "chains": [
+        "A",
+        "B"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3471447229385376,
+          "score_max": 0.7748073935508728,
+          "score_std": 0.12361732870340347
+        },
+        "43": {
+          "score_mean": 0.23260699212551117,
+          "score_max": 0.683610737323761,
+          "score_std": 0.14302052557468414
+        },
+        "44": {
+          "score_mean": 0.26041585206985474,
+          "score_max": 0.5183595418930054,
+          "score_std": 0.06855468451976776
+        }
+      }
+    },
+    "7KQ0": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.4,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2021-05-19T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 807,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3614387810230255,
+          "score_max": 0.7067928910255432,
+          "score_std": 0.10421285778284073
+        },
+        "43": {
+          "score_mean": 0.23548807203769684,
+          "score_max": 0.6800962686538696,
+          "score_std": 0.13121183216571808
+        },
+        "44": {
+          "score_mean": 0.25124868750572205,
+          "score_max": 0.4345134496688843,
+          "score_std": 0.05787358060479164
+        }
+      }
+    },
+    "7KQ1": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.3,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2021-05-19T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 816,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3671497404575348,
+          "score_max": 0.7002384662628174,
+          "score_std": 0.10274823755025864
+        },
+        "43": {
+          "score_mean": 0.2540896236896515,
+          "score_max": 0.710720419883728,
+          "score_std": 0.13828864693641663
+        },
+        "44": {
+          "score_mean": 0.2599254846572876,
+          "score_max": 0.4414266347885132,
+          "score_std": 0.062405019998550415
+        }
+      }
+    },
+    "7M5L": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.0,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2021-08-11T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 799,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.36983904242515564,
+          "score_max": 0.6885389685630798,
+          "score_std": 0.10562139004468918
+        },
+        "43": {
+          "score_mean": 0.2551295757293701,
+          "score_max": 0.6837970018386841,
+          "score_std": 0.13914495706558228
+        },
+        "44": {
+          "score_mean": 0.2608810365200043,
+          "score_max": 0.4307918846607208,
+          "score_std": 0.06084919348359108
+        }
+      }
+    },
+    "7M5M": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.0,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2021-08-11T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 782,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.363616943359375,
+          "score_max": 0.697852611541748,
+          "score_std": 0.10808572173118591
+        },
+        "43": {
+          "score_mean": 0.2451491504907608,
+          "score_max": 0.6801872849464417,
+          "score_std": 0.13596734404563904
+        },
+        "44": {
+          "score_mean": 0.25472041964530945,
+          "score_max": 0.4346254765987396,
+          "score_std": 0.05713934823870659
+        }
+      }
+    },
+    "7M5N": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.11,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2021-08-11T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 772,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3640317916870117,
+          "score_max": 0.7156121134757996,
+          "score_std": 0.11212385445833206
+        },
+        "43": {
+          "score_mean": 0.24756690859794617,
+          "score_max": 0.6922060251235962,
+          "score_std": 0.14019526541233063
+        },
+        "44": {
+          "score_mean": 0.25403547286987305,
+          "score_max": 0.4321233332157135,
+          "score_std": 0.0582767017185688
+        }
+      }
+    },
+    "7NV0": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.4,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2021-11-10T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1180,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.30414965748786926,
+          "score_max": 0.691545844078064,
+          "score_std": 0.12238875031471252
+        },
+        "43": {
+          "score_mean": 0.2535158395767212,
+          "score_max": 0.7712542414665222,
+          "score_std": 0.1578025221824646
+        },
+        "44": {
+          "score_mean": 0.23560161888599396,
+          "score_max": 0.4175896942615509,
+          "score_std": 0.05300618335604668
+        }
+      }
+    },
+    "7NV1": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 6.4,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2021-11-03T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1180,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3043094575405121,
+          "score_max": 0.6915659308433533,
+          "score_std": 0.12267259508371353
+        },
+        "43": {
+          "score_mean": 0.25363051891326904,
+          "score_max": 0.7711272835731506,
+          "score_std": 0.15801914036273956
+        },
+        "44": {
+          "score_mean": 0.23566128313541412,
+          "score_max": 0.4176178574562073,
+          "score_std": 0.053133830428123474
+        }
+      }
+    },
+    "7QNZ": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 4.58,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2023-01-11T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1390,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.29817652702331543,
+          "score_max": 0.709389328956604,
+          "score_std": 0.11492965370416641
+        },
+        "43": {
+          "score_mean": 0.265217125415802,
+          "score_max": 0.7981859445571899,
+          "score_std": 0.15935593843460083
+        },
+        "44": {
+          "score_mean": 0.24451054632663727,
+          "score_max": 0.4230029881000519,
+          "score_std": 0.053504280745983124
+        }
+      }
+    },
+    "7QO1": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 4.4,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2023-01-11T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1694,
+      "chains": [
+        "A",
+        "B",
+        "F",
+        "G",
+        "Y"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.28449317812919617,
+          "score_max": 0.7116259336471558,
+          "score_std": 0.11286859959363937
+        },
+        "43": {
+          "score_mean": 0.26144713163375854,
+          "score_max": 0.8068389892578125,
+          "score_std": 0.15417322516441345
+        },
+        "44": {
+          "score_mean": 0.23844566941261292,
+          "score_max": 0.4177022874355316,
+          "score_std": 0.051142171025276184
+        }
+      }
+    },
+    "8B8T": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 4.2,
+      "method": "EM",
+      "n_pcna_length_chains": 4,
+      "release_date": "2023-01-11T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 989,
+      "chains": [
+        "A",
+        "E",
+        "F",
+        "G"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3185679018497467,
+          "score_max": 0.70323246717453,
+          "score_std": 0.12222805619239807
+        },
+        "43": {
+          "score_mean": 0.26167285442352295,
+          "score_max": 0.7745529413223267,
+          "score_std": 0.16729305684566498
+        },
+        "44": {
+          "score_mean": 0.2408236414194107,
+          "score_max": 0.41931694746017456,
+          "score_std": 0.054753731936216354
+        }
+      }
+    },
+    "8COB": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.73,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2023-04-19T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 779,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3622667193412781,
+          "score_max": 0.7069727182388306,
+          "score_std": 0.10776495188474655
+        },
+        "43": {
+          "score_mean": 0.2536001205444336,
+          "score_max": 0.7577140927314758,
+          "score_std": 0.14836809039115906
+        },
+        "44": {
+          "score_mean": 0.2551591098308563,
+          "score_max": 0.4420371651649475,
+          "score_std": 0.05980813875794411
+        }
+      }
+    },
+    "8E84": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.1,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2023-04-12T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 738,
+      "chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.35853663086891174,
+          "score_max": 0.6985222697257996,
+          "score_std": 0.11490754038095474
+        },
+        "43": {
+          "score_mean": 0.2443307340145111,
+          "score_max": 0.7193260192871094,
+          "score_std": 0.14610783755779266
+        },
+        "44": {
+          "score_mean": 0.2528087794780731,
+          "score_max": 0.44478553533554077,
+          "score_std": 0.0611552856862545
+        }
+      }
+    },
+    "8F5Q": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 1.9,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2023-09-27T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 746,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3577662408351898,
+          "score_max": 0.7102721333503723,
+          "score_std": 0.11315261572599411
+        },
+        "43": {
+          "score_mean": 0.25692877173423767,
+          "score_max": 0.7651188969612122,
+          "score_std": 0.1588907241821289
+        },
+        "44": {
+          "score_mean": 0.2553958594799042,
+          "score_max": 0.7121370434761047,
+          "score_std": 0.07245630025863647
+        }
+      }
+    },
+    "8GCJ": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.85,
+      "method": "X-ray",
+      "n_pcna_length_chains": 6,
+      "release_date": "2024-05-29T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1514,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.36016833782196045,
+          "score_max": 0.7102246284484863,
+          "score_std": 0.1103234514594078
+        },
+        "43": {
+          "score_mean": 0.2521543502807617,
+          "score_max": 0.7221530675888062,
+          "score_std": 0.14827866852283478
+        },
+        "44": {
+          "score_mean": 0.2562923729419708,
+          "score_max": 0.4327112138271332,
+          "score_std": 0.061179209500551224
+        }
+      }
+    },
+    "8GL9": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.81,
+      "method": "X-ray",
+      "n_pcna_length_chains": 4,
+      "release_date": "2023-07-26T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 962,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3627529740333557,
+          "score_max": 0.7117666006088257,
+          "score_std": 0.11830243468284607
+        },
+        "43": {
+          "score_mean": 0.2729303240776062,
+          "score_max": 0.7738186120986938,
+          "score_std": 0.1728931963443756
+        },
+        "44": {
+          "score_mean": 0.26340657472610474,
+          "score_max": 0.7739370465278625,
+          "score_std": 0.08391416817903519
+        }
+      }
+    },
+    "8GLA": {
+      "tier": "tier1_human",
+      "flag": "POSITIVE_CONTROL",
+      "flag_note": "AOH1996/ZQZ bound at the A-B interface; 3.77 A, above the 3.5 A filter; in PCNA fine-tuning, so not independent (PMID 37531956)",
+      "resolution_angstrom": 3.77,
+      "method": "X-ray",
+      "n_pcna_length_chains": 4,
+      "release_date": "2023-07-26T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 952,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.36373281478881836,
+          "score_max": 0.7283762097358704,
+          "score_std": 0.11776654422283173
+        },
+        "43": {
+          "score_mean": 0.28562045097351074,
+          "score_max": 0.7971780896186829,
+          "score_std": 0.1804952472448349
+        },
+        "44": {
+          "score_mean": 0.274213582277298,
+          "score_max": 0.8736566305160522,
+          "score_std": 0.10760475695133209
+        }
+      }
+    },
+    "8UI7": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 4.2,
+      "method": "EM",
+      "release_date": "2024-05-29T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 2760,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.2661052346229553,
+          "score_max": 0.8215304613113403,
+          "score_std": 0.12816758453845978
+        },
+        "43": {
+          "score_mean": 0.26896533370018005,
+          "score_max": 0.8124909400939941,
+          "score_std": 0.1559305042028427
+        },
+        "44": {
+          "score_mean": 0.2246129959821701,
+          "score_max": 0.46874284744262695,
+          "score_std": 0.049989983439445496
+        }
+      }
+    },
+    "8UI8": {
+      "tier": "tier1_human",
+      "assembly_warning": "two PCNA chains: one ring interface present, ring incomplete; interface results are interpretable, ring-wide ones are not",
+      "resolution_angstrom": 3.1,
+      "method": "EM",
+      "n_pcna_length_chains": 2,
+      "release_date": "2024-05-29T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 2499,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.2522161602973938,
+          "score_max": 0.8286157846450806,
+          "score_std": 0.12441996484994888
+        },
+        "43": {
+          "score_mean": 0.2571428120136261,
+          "score_max": 0.8162369132041931,
+          "score_std": 0.1431722790002823
+        },
+        "44": {
+          "score_mean": 0.21888548135757446,
+          "score_max": 0.4482758641242981,
+          "score_std": 0.04505535587668419
+        }
+      }
+    },
+    "8UI9": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.5,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2024-05-29T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 2760,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.26386556029319763,
+          "score_max": 0.8295729160308838,
+          "score_std": 0.12682367861270905
+        },
+        "43": {
+          "score_mean": 0.2644452154636383,
+          "score_max": 0.8182969689369202,
+          "score_std": 0.1525828242301941
+        },
+        "44": {
+          "score_mean": 0.22338296473026276,
+          "score_max": 0.45162221789360046,
+          "score_std": 0.04879532754421234
+        }
+      }
+    },
+    "8UII": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.04,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2024-05-29T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 2743,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.26210302114486694,
+          "score_max": 0.8261803984642029,
+          "score_std": 0.12710973620414734
+        },
+        "43": {
+          "score_mean": 0.2621525228023529,
+          "score_max": 0.819581151008606,
+          "score_std": 0.1517290323972702
+        },
+        "44": {
+          "score_mean": 0.22187623381614685,
+          "score_max": 0.446834534406662,
+          "score_std": 0.04767949879169464
+        }
+      }
+    },
+    "8UMT": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.33,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2024-05-08T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 2625,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.26294299960136414,
+          "score_max": 0.8490509986877441,
+          "score_std": 0.13403697311878204
+        },
+        "43": {
+          "score_mean": 0.26593974232673645,
+          "score_max": 0.8158763647079468,
+          "score_std": 0.156264528632164
+        },
+        "44": {
+          "score_mean": 0.22246655821800232,
+          "score_max": 0.49629873037338257,
+          "score_std": 0.050461430102586746
+        }
+      }
+    },
+    "8UMU": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.16,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2024-05-08T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 2603,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.2650751769542694,
+          "score_max": 0.8260077834129333,
+          "score_std": 0.1323261260986328
+        },
+        "43": {
+          "score_mean": 0.27061039209365845,
+          "score_max": 0.8156554102897644,
+          "score_std": 0.15661892294883728
+        },
+        "44": {
+          "score_mean": 0.2236524224281311,
+          "score_max": 0.45746833086013794,
+          "score_std": 0.050254933536052704
+        }
+      }
+    },
+    "8UMV": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.75,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2024-05-08T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 2647,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.26110467314720154,
+          "score_max": 0.8306936025619507,
+          "score_std": 0.12993231415748596
+        },
+        "43": {
+          "score_mean": 0.26135340332984924,
+          "score_max": 0.7951886653900146,
+          "score_std": 0.15078559517860413
+        },
+        "44": {
+          "score_mean": 0.22079457342624664,
+          "score_max": 0.46050363779067993,
+          "score_std": 0.048097897320985794
+        }
+      }
+    },
+    "8UMW": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.93,
+      "method": "EM",
+      "release_date": "2024-05-08T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 2647,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.26116764545440674,
+          "score_max": 0.8257589936256409,
+          "score_std": 0.1297331154346466
+        },
+        "43": {
+          "score_mean": 0.26152437925338745,
+          "score_max": 0.7954597473144531,
+          "score_std": 0.15073245763778687
+        },
+        "44": {
+          "score_mean": 0.22086918354034424,
+          "score_max": 0.4558465778827667,
+          "score_std": 0.047988686710596085
+        }
+      }
+    },
+    "8UMY": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.83,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2024-05-08T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 2647,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.26233744621276855,
+          "score_max": 0.82818603515625,
+          "score_std": 0.13079281151294708
+        },
+        "43": {
+          "score_mean": 0.26675841212272644,
+          "score_max": 0.7997783422470093,
+          "score_std": 0.1544678807258606
+        },
+        "44": {
+          "score_mean": 0.22191141545772552,
+          "score_max": 0.4611499309539795,
+          "score_std": 0.048898011445999146
+        }
+      }
+    },
+    "8UN0": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.0,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2024-05-08T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 2647,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.26072195172309875,
+          "score_max": 0.8302779793739319,
+          "score_std": 0.1304638832807541
+        },
+        "43": {
+          "score_mean": 0.26228344440460205,
+          "score_max": 0.796785295009613,
+          "score_std": 0.15130357444286346
+        },
+        "44": {
+          "score_mean": 0.22079023718833923,
+          "score_max": 0.4593549072742462,
+          "score_std": 0.04815875366330147
+        }
+      }
+    },
+    "8YJH": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.68,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2024-12-04T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1115,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3185798227787018,
+          "score_max": 0.7586620450019836,
+          "score_std": 0.1269070953130722
+        },
+        "43": {
+          "score_mean": 0.24749942123889923,
+          "score_max": 0.768324613571167,
+          "score_std": 0.1562398076057434
+        },
+        "44": {
+          "score_mean": 0.24210040271282196,
+          "score_max": 0.7895527482032776,
+          "score_std": 0.06863727420568466
+        }
+      }
+    },
+    "8YJL": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.51,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2024-12-04T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1115,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3211066722869873,
+          "score_max": 0.7609423995018005,
+          "score_std": 0.1277765929698944
+        },
+        "43": {
+          "score_mean": 0.25471803545951843,
+          "score_max": 0.7852786183357239,
+          "score_std": 0.16242285072803497
+        },
+        "44": {
+          "score_mean": 0.24272868037223816,
+          "score_max": 0.4743432104587555,
+          "score_std": 0.059137582778930664
+        }
+      }
+    },
+    "8YJQ": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.51,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2024-12-04T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1115,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3206721842288971,
+          "score_max": 0.753638505935669,
+          "score_std": 0.1268245428800583
+        },
+        "43": {
+          "score_mean": 0.251590371131897,
+          "score_max": 0.781976044178009,
+          "score_std": 0.16041654348373413
+        },
+        "44": {
+          "score_mean": 0.2452521175146103,
+          "score_max": 0.7898561358451843,
+          "score_std": 0.07223572582006454
+        }
+      }
+    },
+    "8YJR": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.51,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2024-12-04T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1113,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.32074448466300964,
+          "score_max": 0.7509905099868774,
+          "score_std": 0.1269153654575348
+        },
+        "43": {
+          "score_mean": 0.257095605134964,
+          "score_max": 0.776131808757782,
+          "score_std": 0.16320618987083435
+        },
+        "44": {
+          "score_mean": 0.24251499772071838,
+          "score_max": 0.4532570540904999,
+          "score_std": 0.05881575122475624
+        }
+      }
+    },
+    "8YJS": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.55,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2024-12-04T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1111,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.32103878259658813,
+          "score_max": 0.7610962986946106,
+          "score_std": 0.1289185732603073
+        },
+        "43": {
+          "score_mean": 0.25562945008277893,
+          "score_max": 0.7874870896339417,
+          "score_std": 0.1633194535970688
+        },
+        "44": {
+          "score_mean": 0.24471452832221985,
+          "score_max": 0.7761548161506653,
+          "score_std": 0.06877034902572632
+        }
+      }
+    },
+    "8YJU": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.78,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2024-12-04T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1111,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3223421275615692,
+          "score_max": 0.7535275816917419,
+          "score_std": 0.1284927874803543
+        },
+        "43": {
+          "score_mean": 0.25473329424858093,
+          "score_max": 0.7794169187545776,
+          "score_std": 0.16165871918201447
+        },
+        "44": {
+          "score_mean": 0.2443736344575882,
+          "score_max": 0.7746507525444031,
+          "score_std": 0.06985238194465637
+        }
+      }
+    },
+    "8YJV": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.51,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2024-12-04T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1111,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.31922420859336853,
+          "score_max": 0.736635148525238,
+          "score_std": 0.12571477890014648
+        },
+        "43": {
+          "score_mean": 0.25424811244010925,
+          "score_max": 0.7865288853645325,
+          "score_std": 0.16113580763339996
+        },
+        "44": {
+          "score_mean": 0.24281078577041626,
+          "score_max": 0.7047498226165771,
+          "score_std": 0.0664033442735672
+        }
+      }
+    },
+    "8YJW": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.55,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2024-12-04T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1116,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3198542892932892,
+          "score_max": 0.7688354253768921,
+          "score_std": 0.12733595073223114
+        },
+        "43": {
+          "score_mean": 0.2488730400800705,
+          "score_max": 0.7682814002037048,
+          "score_std": 0.1584872603416443
+        },
+        "44": {
+          "score_mean": 0.24464654922485352,
+          "score_max": 0.7619526386260986,
+          "score_std": 0.07203078269958496
+        }
+      }
+    },
+    "8YJZ": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 5.15,
+      "method": "EM",
+      "n_pcna_length_chains": 4,
+      "release_date": "2024-12-04T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1744,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "G",
+        "H",
+        "I"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.291309118270874,
+          "score_max": 0.7853893041610718,
+          "score_std": 0.12529273331165314
+        },
+        "43": {
+          "score_mean": 0.271156907081604,
+          "score_max": 0.8326737284660339,
+          "score_std": 0.1645273119211197
+        },
+        "44": {
+          "score_mean": 0.23512913286685944,
+          "score_max": 0.5118359923362732,
+          "score_std": 0.05428566411137581
+        }
+      }
+    },
+    "8ZWO": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.99,
+      "method": "EM",
+      "n_pcna_length_chains": 4,
+      "release_date": "2025-06-18T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 2504,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.261070191860199,
+          "score_max": 0.8222554922103882,
+          "score_std": 0.13176584243774414
+        },
+        "43": {
+          "score_mean": 0.26584354043006897,
+          "score_max": 0.8257431387901306,
+          "score_std": 0.15766604244709015
+        },
+        "44": {
+          "score_mean": 0.22238457202911377,
+          "score_max": 0.4566843807697296,
+          "score_std": 0.049518756568431854
+        }
+      }
+    },
+    "9B8S": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 5.01,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2024-09-11T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1928,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.28949159383773804,
+          "score_max": 0.8066371083259583,
+          "score_std": 0.10909947007894516
+        },
+        "43": {
+          "score_mean": 0.2530888020992279,
+          "score_max": 0.7852283120155334,
+          "score_std": 0.14939023554325104
+        },
+        "44": {
+          "score_mean": 0.23590923845767975,
+          "score_max": 0.4933932423591614,
+          "score_std": 0.05063102766871452
+        }
+      }
+    },
+    "9B8T": {
+      "tier": "tier1_human",
+      "flag": "CHAIN_ASSIGNMENT_HAZARD",
+      "flag_note": "chain A is DNA pol epsilon; PCNA is chains B/C/D",
+      "resolution_angstrom": 2.95,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2024-09-11T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1929,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.28784456849098206,
+          "score_max": 0.8174934983253479,
+          "score_std": 0.10868925601243973
+        },
+        "43": {
+          "score_mean": 0.24520628154277802,
+          "score_max": 0.7916284203529358,
+          "score_std": 0.14471454918384552
+        },
+        "44": {
+          "score_mean": 0.23426084220409393,
+          "score_max": 0.46822407841682434,
+          "score_std": 0.04961753264069557
+        }
+      }
+    },
+    "9CG4": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.37,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2025-02-19T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 966,
+      "chains": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3305143415927887,
+          "score_max": 0.7063218355178833,
+          "score_std": 0.11978483200073242
+        },
+        "43": {
+          "score_mean": 0.2564650774002075,
+          "score_max": 0.7781029343605042,
+          "score_std": 0.16287443041801453
+        },
+        "44": {
+          "score_mean": 0.24441269040107727,
+          "score_max": 0.4417145550251007,
+          "score_std": 0.05934516713023186
+        }
+      }
+    },
+    "9CHM": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.47,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2025-02-19T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 967,
+      "chains": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3362417221069336,
+          "score_max": 0.7068824768066406,
+          "score_std": 0.11976063251495361
+        },
+        "43": {
+          "score_mean": 0.2662216126918793,
+          "score_max": 0.7901058793067932,
+          "score_std": 0.16811107099056244
+        },
+        "44": {
+          "score_mean": 0.24975624680519104,
+          "score_max": 0.45024117827415466,
+          "score_std": 0.062404245138168335
+        }
+      }
+    },
+    "9CL7": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.83,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2025-02-19T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1395,
+      "chains": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.2950207591056824,
+          "score_max": 0.7914615273475647,
+          "score_std": 0.12678420543670654
+        },
+        "43": {
+          "score_mean": 0.27685821056365967,
+          "score_max": 0.8350925445556641,
+          "score_std": 0.179681196808815
+        },
+        "44": {
+          "score_mean": 0.23388640582561493,
+          "score_max": 0.4507485330104828,
+          "score_std": 0.05827462673187256
+        }
+      }
+    },
+    "9CMA": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.97,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2025-02-19T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1397,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.2912345230579376,
+          "score_max": 0.8065866827964783,
+          "score_std": 0.12515410780906677
+        },
+        "43": {
+          "score_mean": 0.2667817771434784,
+          "score_max": 0.8057245016098022,
+          "score_std": 0.17242896556854248
+        },
+        "44": {
+          "score_mean": 0.23284558951854706,
+          "score_max": 0.4346006512641907,
+          "score_std": 0.05552731081843376
+        }
+      }
+    },
+    "9EOA": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.27,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2025-01-29T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1337,
+      "chains": [
+        "A",
+        "F",
+        "G",
+        "H"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.2888143062591553,
+          "score_max": 0.8071755766868591,
+          "score_std": 0.12532688677310944
+        },
+        "43": {
+          "score_mean": 0.2663439214229584,
+          "score_max": 0.8006067872047424,
+          "score_std": 0.1686088889837265
+        },
+        "44": {
+          "score_mean": 0.2319563329219818,
+          "score_max": 0.5749551057815552,
+          "score_std": 0.05858867987990379
+        }
+      }
+    },
+    "9F6D": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.6,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2024-08-07T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1918,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.28714191913604736,
+          "score_max": 0.8211038708686829,
+          "score_std": 0.10810814797878265
+        },
+        "43": {
+          "score_mean": 0.23843492567539215,
+          "score_max": 0.7801567912101746,
+          "score_std": 0.13937583565711975
+        },
+        "44": {
+          "score_mean": 0.23195728659629822,
+          "score_max": 0.49567949771881104,
+          "score_std": 0.047917336225509644
+        }
+      }
+    },
+    "9F6E": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.74,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2024-08-07T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1918,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.2898658215999603,
+          "score_max": 0.8175016641616821,
+          "score_std": 0.10819264501333237
+        },
+        "43": {
+          "score_mean": 0.24852782487869263,
+          "score_max": 0.7860003113746643,
+          "score_std": 0.14528888463974
+        },
+        "44": {
+          "score_mean": 0.2354150414466858,
+          "score_max": 0.5079344511032104,
+          "score_std": 0.05005444213747978
+        }
+      }
+    },
+    "9F6F": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.75,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2024-08-07T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1918,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.29005154967308044,
+          "score_max": 0.8197776079177856,
+          "score_std": 0.10822036117315292
+        },
+        "43": {
+          "score_mean": 0.24926316738128662,
+          "score_max": 0.7903185486793518,
+          "score_std": 0.1466788351535797
+        },
+        "44": {
+          "score_mean": 0.23576955497264862,
+          "score_max": 0.5110285878181458,
+          "score_std": 0.05030965805053711
+        }
+      }
+    },
+    "9GY0": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.42,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2025-01-29T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1339,
+      "chains": [
+        "A",
+        "E",
+        "F",
+        "G"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.28738102316856384,
+          "score_max": 0.8106678128242493,
+          "score_std": 0.12757787108421326
+        },
+        "43": {
+          "score_mean": 0.26269835233688354,
+          "score_max": 0.8130411505699158,
+          "score_std": 0.168282613158226
+        },
+        "44": {
+          "score_mean": 0.2312808483839035,
+          "score_max": 0.6607443690299988,
+          "score_std": 0.05883484333753586
+        }
+      }
+    },
+    "9IIN": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.2,
+      "method": "EM",
+      "n_pcna_length_chains": 4,
+      "release_date": "2025-06-25T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 2504,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.26420119404792786,
+          "score_max": 0.808734655380249,
+          "score_std": 0.13264866173267365
+        },
+        "43": {
+          "score_mean": 0.271492063999176,
+          "score_max": 0.8239380717277527,
+          "score_std": 0.15975825488567352
+        },
+        "44": {
+          "score_mean": 0.22454261779785156,
+          "score_max": 0.4825289249420166,
+          "score_std": 0.051379770040512085
+        }
+      }
+    },
+    "9N3L": {
+      "tier": "tier1_human",
+      "assembly_warning": "single PCNA chain in the deposited file: a two-subunit interface pocket such as the AOH1996 site cannot exist here",
+      "resolution_angstrom": 1.9,
+      "method": "X-ray",
+      "n_pcna_length_chains": 1,
+      "release_date": "2026-02-25T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 246,
+      "chains": [
+        "A"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3621233105659485,
+          "score_max": 0.6909129023551941,
+          "score_std": 0.12157098203897476
+        },
+        "43": {
+          "score_mean": 0.2521887719631195,
+          "score_max": 0.6876474618911743,
+          "score_std": 0.1557902991771698
+        },
+        "44": {
+          "score_mean": 0.2641412913799286,
+          "score_max": 0.4574922025203705,
+          "score_std": 0.0700933188199997
+        }
+      }
+    },
+    "9NE6": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.11,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2025-06-04T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1923,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.2905474007129669,
+          "score_max": 0.8129212260246277,
+          "score_std": 0.10853106528520584
+        },
+        "43": {
+          "score_mean": 0.24496181309223175,
+          "score_max": 0.781528651714325,
+          "score_std": 0.14399467408657074
+        },
+        "44": {
+          "score_mean": 0.23419547080993652,
+          "score_max": 0.4662715792655945,
+          "score_std": 0.04913530871272087
+        }
+      }
+    },
+    "9NE7": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.53,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2025-06-04T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1921,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.2898358106613159,
+          "score_max": 0.8166970014572144,
+          "score_std": 0.10799820721149445
+        },
+        "43": {
+          "score_mean": 0.24912849068641663,
+          "score_max": 0.792349636554718,
+          "score_std": 0.1463562250137329
+        },
+        "44": {
+          "score_mean": 0.2360018789768219,
+          "score_max": 0.5585084557533264,
+          "score_std": 0.05079961568117142
+        }
+      }
+    },
+    "9NE8": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.6,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2025-06-04T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1921,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.2902141213417053,
+          "score_max": 0.8153823018074036,
+          "score_std": 0.10856292396783829
+        },
+        "43": {
+          "score_mean": 0.2526645064353943,
+          "score_max": 0.7867331504821777,
+          "score_std": 0.1475703865289688
+        },
+        "44": {
+          "score_mean": 0.23621152341365814,
+          "score_max": 0.5075582265853882,
+          "score_std": 0.05049336329102516
+        }
+      }
+    },
+    "9NE9": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.88,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2025-06-04T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1935,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.29090288281440735,
+          "score_max": 0.8345565795898438,
+          "score_std": 0.11334872245788574
+        },
+        "43": {
+          "score_mean": 0.24505706131458282,
+          "score_max": 0.8074250221252441,
+          "score_std": 0.1460012048482895
+        },
+        "44": {
+          "score_mean": 0.2349209487438202,
+          "score_max": 0.6521511077880859,
+          "score_std": 0.05241847410798073
+        }
+      }
+    },
+    "9NEA": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.81,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2025-06-04T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1936,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.28803375363349915,
+          "score_max": 0.8344436883926392,
+          "score_std": 0.11226677149534225
+        },
+        "43": {
+          "score_mean": 0.23839858174324036,
+          "score_max": 0.8066962361335754,
+          "score_std": 0.1388394683599472
+        },
+        "44": {
+          "score_mean": 0.23243020474910736,
+          "score_max": 0.6700448989868164,
+          "score_std": 0.05105486139655113
+        }
+      }
+    },
+    "9O6R": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.87,
+      "method": "X-ray",
+      "n_pcna_length_chains": 4,
+      "release_date": "2026-07-15T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 966,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.36038535833358765,
+          "score_max": 0.7132888436317444,
+          "score_std": 0.11788314580917358
+        },
+        "43": {
+          "score_mean": 0.266041100025177,
+          "score_max": 0.770159125328064,
+          "score_std": 0.16938374936580658
+        },
+        "44": {
+          "score_mean": 0.26254525780677795,
+          "score_max": 0.7347958087921143,
+          "score_std": 0.0798797607421875
+        }
+      }
+    },
+    "9SRI": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.3,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2026-03-18T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 1918,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.28787702322006226,
+          "score_max": 0.8202163577079773,
+          "score_std": 0.10868217051029205
+        },
+        "43": {
+          "score_mean": 0.24253804981708527,
+          "score_max": 0.7825879454612732,
+          "score_std": 0.14231464266777039
+        },
+        "44": {
+          "score_mean": 0.2332373559474945,
+          "score_max": 0.49156707525253296,
+          "score_std": 0.04864645004272461
+        }
+      }
+    },
+    "9T03": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.79,
+      "method": "EM",
+      "n_pcna_length_chains": 3,
+      "release_date": "2026-10-28T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 768,
+      "chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.36276426911354065,
+          "score_max": 0.6966983675956726,
+          "score_std": 0.11438069492578506
+        },
+        "43": {
+          "score_mean": 0.2440311461687088,
+          "score_max": 0.677381157875061,
+          "score_std": 0.13665731251239777
+        },
+        "44": {
+          "score_mean": 0.25287720561027527,
+          "score_max": 0.43805408477783203,
+          "score_std": 0.05949751287698746
+        }
+      }
+    },
+    "9UIQ": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 3.2,
+      "method": "EM",
+      "n_pcna_length_chains": 4,
+      "release_date": "2026-02-25T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 2504,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.2642015814781189,
+          "score_max": 0.808734655380249,
+          "score_std": 0.13264845311641693
+        },
+        "43": {
+          "score_mean": 0.27149200439453125,
+          "score_max": 0.8239379525184631,
+          "score_std": 0.159758061170578
+        },
+        "44": {
+          "score_mean": 0.2245425432920456,
+          "score_max": 0.4825288653373718,
+          "score_std": 0.051379479467868805
+        }
+      }
+    },
+    "9VGW": {
+      "tier": "tier1_human",
+      "resolution_angstrom": 2.7,
+      "method": "X-ray",
+      "n_pcna_length_chains": 3,
+      "release_date": "2025-09-10T00:00:00.000+00:00",
+      "status": "scored",
+      "n_residues": 767,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "per_seed_score_stats": {
+        "42": {
+          "score_mean": 0.3585766553878784,
+          "score_max": 0.6927490830421448,
+          "score_std": 0.10892391949892044
+        },
+        "43": {
+          "score_mean": 0.24375391006469727,
+          "score_max": 0.7365846633911133,
+          "score_std": 0.14617237448692322
+        },
+        "44": {
+          "score_mean": 0.2503894865512848,
+          "score_max": 0.4391341209411621,
+          "score_std": 0.058272335678339005
+        }
+      }
+    }
+  },
+  "n_scored": 104,
+  "n_skipped": 0,
+  "elapsed_seconds": 898.4
+}

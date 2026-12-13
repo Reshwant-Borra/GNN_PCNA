@@ -110,3 +110,24 @@ md_validation_4070/GATE6_DECISION.json
 # Local checkpoint working directory (52 MB binaries + meta sidecars).
 # Frozen provenance checkpoints live under artifacts/go_prep/ and ARE tracked.
 checkpoints/
+
+# --- expanded PCNA crawl (2026-12): inputs and features are re-fetchable ---
+# 106 MB of deposited structures, re-download with scripts/pcna_expanded_crawl.py
+# (the 7 core structures below predate the crawl and stay tracked)
+data/raw/*.pdb
+!data/raw/1GQY.pdb
+!data/raw/1W60.pdb
+!data/raw/2HNX.pdb
+!data/raw/2K1V.pdb
+!data/raw/2WER.pdb
+!data/raw/3FU8.pdb
+!data/raw/8GLA.pdb
+# Ligand-stripped copies, regenerate with src/data_processing/fetch_structures.py
+data/processed/
+# ESM2 node features for the crawl (259 MB, regenerate with scripts/score_pcna_expanded.py)
+data/esm_features_expanded/
+
+# Structural-figure intermediates (regenerate with paper/structural_figures/render_figures.py)
+paper/structural_figures/_cache/
+paper/structural_figures/_prepared/
+paper/structural_figures/_renders/

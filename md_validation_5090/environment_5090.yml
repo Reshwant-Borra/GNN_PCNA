@@ -1,0 +1,55 @@
+# Conda environment for the PCNA MD validation on an RTX 5090 (Blackwell).
+#
+# WHY A SEPARATE FILE FROM md_validation_4070/environment.yml
+# -----------------------------------------------------------
+# The 4070 file says:
+#
+#     - openmm>=8.1          # CUDA build is auto-selected on the 4070
+#     - cudatoolkit          # let conda match the OpenMM CUDA build
+#
+# "Let conda match" is right on Ada (sm_89), where almost any CUDA 11/12
+# build works. It is NOT right on Blackwell. The RTX 5090 is compute
+# capability 12.0 (sm_120), and OpenMM compiles its CUDA kernels at run time
+# with nvrtc for the detected architecture. An nvrtc older than CUDA 12.8 does
+# not know sm_120 and refuses to compile for it, so an unpinned solve can
+# produce an environment that imports cleanly, registers the CUDA platform,
+# and then dies when the first Context is built.
+#
+# Hence the hard floor on cuda-version. Everything else is deliberately the
+# same as the 4070 environment: SAME packages, so the science, the frozen
+# analysis protocol and its sha256 are untouched. This file changes which
+# CUDA an identical scientific stack is built against, and nothing else.
+#
+# USAGE
+#     conda env create -f environment_5090.yml
+#     conda activate pcna-md-5090
+#     python md_validation_5090/preflight_5090.py
+#
+# If the solve gives you a CPU-only OpenMM (preflight will say so), force the
+# CUDA variant explicitly:
+#     conda install -c conda-forge "openmm>=8.2=*cuda*" "cuda-version>=12.8"
+#
+# Prefer mamba if it is available; the CUDA metapackages make this solve slow.
+
+name: pcna-md-5090
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+
+  # --- the Blackwell-specific part -----------------------------------------
+  - cuda-version>=12.8   # HARD FLOOR: below this, nvrtc cannot target sm_120
+  - openmm>=8.2          # first series with CUDA 12.8 builds on conda-forge
+
+  # --- identical to the 4070 environment ------------------------------------
+  - pdbfixer
+  - gemmi                # builds the BIOLOGICAL ASSEMBLY (homotrimer) from the
+                         # mmCIF - required by run_md.py v2
+  - mdtraj
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+
+  # optional but recommended for true pocket-volume tracking:
+  - fpocket

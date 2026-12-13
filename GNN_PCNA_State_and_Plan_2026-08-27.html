@@ -1,0 +1,800 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>GNN-PCNA — Where We Are, What Went Wrong, What We Do Next</title>
+<style>
+  @page { size: Letter; margin: 18mm 16mm 16mm 16mm; }
+
+  :root {
+    --ink:      #16181d;
+    --ink-soft: #4a5058;
+    --line:     #d5d8de;
+    --line-2:   #e8eaee;
+    --accent:   #7a1f2b;
+    --good:     #1f6b3a;
+    --warn:     #8a5a00;
+    --bad:      #a11b1b;
+    --panel:    #f6f7f9;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    font-family: "Charter", "Georgia", "Cambria", serif;
+    font-size: 10.4pt;
+    line-height: 1.52;
+    color: var(--ink);
+    margin: 0;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  h1, h2, h3, h4 { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; line-height: 1.22; }
+
+  /* ---------- cover ---------- */
+  .cover { border-bottom: 2.5pt solid var(--ink); padding-bottom: 10pt; margin-bottom: 16pt; }
+  .kicker {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 8pt; letter-spacing: .14em; text-transform: uppercase;
+    color: var(--accent); font-weight: 700; margin-bottom: 6pt;
+  }
+  h1 { font-size: 20pt; margin: 0 0 6pt; letter-spacing: -0.2pt; }
+  .sub { font-size: 11pt; color: var(--ink-soft); margin: 0 0 10pt; font-style: italic; }
+  .meta {
+    font-family: "Segoe UI", Arial, sans-serif; font-size: 8.4pt; color: var(--ink-soft);
+    display: flex; gap: 18pt; flex-wrap: wrap;
+  }
+  .meta b { color: var(--ink); font-weight: 600; }
+
+  /* ---------- headings ---------- */
+  h2 {
+    font-size: 13.5pt; margin: 20pt 0 8pt; padding-bottom: 4pt;
+    border-bottom: 1pt solid var(--line);
+    page-break-after: avoid;
+  }
+  h2 .num { color: var(--accent); font-weight: 700; margin-right: 7pt; }
+  h3 { font-size: 10.8pt; margin: 13pt 0 5pt; page-break-after: avoid; }
+  h4 { font-size: 9.8pt; margin: 10pt 0 4pt; color: var(--ink-soft); page-break-after: avoid; }
+  p { margin: 0 0 7pt; }
+  ul, ol { margin: 0 0 8pt; padding-left: 17pt; }
+  li { margin-bottom: 4pt; }
+
+  /* ---------- vocab ---------- */
+  .v {
+    font-weight: 700;
+    border-bottom: 1.5pt solid #cfd3da;
+  }
+  code, .mono {
+    font-family: "Consolas", "SF Mono", "Menlo", monospace;
+    font-size: 8.9pt;
+    background: var(--panel);
+    padding: 0.5pt 3pt;
+    border-radius: 2pt;
+  }
+  pre {
+    font-family: "Consolas", monospace; font-size: 8.6pt; line-height: 1.45;
+    background: var(--panel); border-left: 2.5pt solid var(--line);
+    padding: 7pt 9pt; margin: 7pt 0; white-space: pre-wrap; page-break-inside: avoid;
+  }
+
+  /* ---------- tables ---------- */
+  table {
+    width: 100%; border-collapse: collapse; margin: 8pt 0 10pt;
+    font-size: 9.1pt; page-break-inside: avoid;
+  }
+  th {
+    font-family: "Segoe UI", Arial, sans-serif; font-size: 8pt;
+    text-transform: uppercase; letter-spacing: .06em;
+    text-align: left; border-bottom: 1.2pt solid var(--ink); padding: 4pt 6pt 3pt; vertical-align: bottom;
+  }
+  td { padding: 4.5pt 6pt; border-bottom: 0.5pt solid var(--line-2); vertical-align: top; }
+  tr:last-child td { border-bottom: 1pt solid var(--line); }
+  .num-col { text-align: right; font-variant-numeric: tabular-nums; }
+  table.tight td, table.tight th { padding: 3pt 5pt; }
+
+  /* ---------- callouts ---------- */
+  .box {
+    border: 1pt solid var(--line); background: var(--panel);
+    padding: 9pt 11pt; margin: 10pt 0; page-break-inside: avoid;
+  }
+  .box .label {
+    font-family: "Segoe UI", Arial, sans-serif; font-size: 7.6pt; font-weight: 700;
+    letter-spacing: .12em; text-transform: uppercase; color: var(--accent);
+    display: block; margin-bottom: 4pt;
+  }
+  .box p:last-child, .box ul:last-child, .box ol:last-child { margin-bottom: 0; }
+  .box.key { border-left: 3pt solid var(--accent); }
+  .box.do  { border-left: 3pt solid var(--good); }
+  .box.stop{ border-left: 3pt solid var(--bad); }
+
+  /* ---------- status pills ---------- */
+  .pill {
+    font-family: "Segoe UI", Arial, sans-serif; font-size: 7.4pt; font-weight: 700;
+    letter-spacing: .05em; text-transform: uppercase;
+    padding: 1.5pt 5pt; border-radius: 8pt; white-space: nowrap; display: inline-block;
+  }
+  .p-go   { background: #dff0e4; color: var(--good); }
+  .p-hold { background: #fbeed2; color: var(--warn); }
+  .p-no   { background: #f8dede; color: var(--bad); }
+  .p-info { background: #e4e8f0; color: #3a4a63; }
+
+  /* ---------- flow diagram ---------- */
+  .flow { margin: 10pt 0 12pt; page-break-inside: avoid; }
+  .flow-row { display: flex; align-items: stretch; gap: 0; }
+  .node {
+    flex: 1; border: 1pt solid var(--line); background: #fff;
+    padding: 6pt 7pt; text-align: center;
+    font-family: "Segoe UI", Arial, sans-serif; font-size: 8pt; line-height: 1.35;
+  }
+  .node b { display: block; font-size: 8.6pt; margin-bottom: 2pt; }
+  .node .tag { font-size: 7.2pt; color: var(--ink-soft); font-style: italic; }
+  .node.learned { background: #eef3ff; border-color: #b9c8e8; }
+  .node.hand    { background: #fdf2e6; border-color: #e8cba3; }
+  .node.blocked { background: #fbeaea; border-color: #e5b6b6; }
+  .arrow {
+    display: flex; align-items: center; padding: 0 5pt;
+    font-size: 12pt; color: var(--ink-soft);
+  }
+  .legend {
+    font-family: "Segoe UI", Arial, sans-serif; font-size: 7.6pt; color: var(--ink-soft);
+    margin-top: 5pt; display: flex; gap: 14pt; flex-wrap: wrap;
+  }
+  .swatch { display: inline-block; width: 8pt; height: 8pt; border: 1pt solid var(--line); vertical-align: -0.5pt; margin-right: 3pt; }
+
+  /* ---------- misc ---------- */
+  .lead {
+    font-size: 11pt; line-height: 1.5; color: var(--ink);
+    border-left: 3pt solid var(--accent); padding-left: 11pt; margin: 0 0 12pt;
+  }
+  .newpage { page-break-before: always; }
+  .foot {
+    margin-top: 18pt; padding-top: 7pt; border-top: 1pt solid var(--line);
+    font-size: 8.2pt; color: var(--ink-soft); font-style: italic;
+  }
+  .step-h {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--ink); color: #fff; font-size: 9.4pt; font-weight: 600;
+    padding: 4pt 8pt; margin: 14pt 0 7pt; page-break-after: avoid;
+  }
+  .step-h .n { color: #ffd9a0; margin-right: 6pt; }
+  dl.gloss { margin: 0; font-size: 9.2pt; }
+  dl.gloss dt { font-weight: 700; margin-top: 6pt; }
+  dl.gloss dd { margin: 1pt 0 0 0; color: var(--ink-soft); }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="kicker">GNN-PCNA · Internal Team Briefing</div>
+  <h1>Where We Are, What Went Wrong, and How We Train the Model to Actually Find a Pocket</h1>
+  <p class="sub">Written to be read start to finish by the whole team. No prior context needed.</p>
+  <div class="meta">
+    <span><b>Date:</b> 27 August 2026</span>
+    <span><b>Workspace:</b> <code>C:\GNN</code></span>
+    <span><b>Live gate state:</b> <code>PROJECT_STATUS.md</code></span>
+    <span><b>Long version:</b> <code>LITERATURE_REVIEW_AND_POCKET_GAP_2026-08-26.md</code></span>
+  </div>
+</div>
+
+<p class="lead">
+We built something that answers <em>“does this amino acid look like it sits next to a drug?”</em> and then asked it
+<em>“where is the hidden pocket?”</em> Those are different questions. Everything that is stuck downstream — the
+wobbling pocket boundary, the flat apo-versus-holo signal, the molecular dynamics run that proved nothing — traces
+back to that one mismatch. This document explains the mismatch in plain language, and lays out exactly how to fix it.
+</p>
+
+<h2><span class="num">§0</span>The whole thing in eight bullets</h2>
+
+<ol>
+  <li><b>The model works — at the job we trained it for.</b> On a clean, homology-controlled test set it scores
+      <span class="mono">AUPRC 0.2513 / AUROC 0.8649</span>. That job is ranking individual residues by how
+      drug-site-like they look.</li>
+  <li><b>That job is not the project’s job.</b> We need a <em>location</em> — a specific group of residues forming a
+      specific cavity — and a claim that the cavity <em>opens</em>. The model was never scored on either.</li>
+  <li><b>Location is bolted on afterwards.</b> A clustering algorithm called DBSCAN groups the top-scoring residues
+      into a “pocket” <em>outside</em> the network. The network never saw that step and never learned from it.</li>
+  <li><b>So the boundary is unstable.</b> Three training seeds agree on 11 core residues and disagree on the edges
+      (overlap score 0.6792, our internal target is 0.75). The core is real; the edge was never taught.</li>
+  <li><b>The model cannot see motion at all.</b> It reads one frozen structure. Its apo-versus-holo difference at the
+      known drug pocket is <span class="mono">−0.04</span> — i.e. zero. The “it opens” half of our thesis was handed
+      entirely to simulation.</li>
+  <li><b>And the simulation that was supposed to prove it was invalid.</b> Wrong starting structure, no positive
+      control, wrong residues measured, one short replicate, and a numerically corrupt analysis. That result is
+      <em>void</em>, not negative. All six defects are already fixed in the rebuilt package.</li>
+  <li><b>On PCNA specifically, our signal is thin.</b> Best cluster on apo PCNA is 4 residues, 3 of which overlap the
+      known drug site. The real site is 28 residues. That is a lead, not a discovery.</li>
+  <li><b>Two things happen next, in parallel.</b> <b>Track A:</b> run the corrected simulation — one command away.
+      <b>Track B:</b> retrain the model on apo structures labelled from their holo partners, with a loss that actually
+      contains “location.” §3 is the recipe.</li>
+</ol>
+
+<h2 class="newpage"><span class="num">§1</span>The exact state we are in right now</h2>
+
+<h3>1.1 What the system actually is</h3>
+
+<p>
+Six stages. Only stage 3 is learned. Everything that produces our final answer — the pocket location — happens in
+stages 4 and 5, which are hand-written rules, and stage 6, which has not run.
+</p>
+
+<div class="flow">
+  <div class="flow-row">
+    <div class="node"><b>1 · Structure</b><span class="tag">PDB file → 3-chain ring</span></div>
+    <div class="arrow">›</div>
+    <div class="node"><b>2 · Graph</b><span class="tag">residue = node, 8 Å contact = edge</span></div>
+    <div class="arrow">›</div>
+    <div class="node learned"><b>3 · GNN</b><span class="tag">one score per residue</span></div>
+  </div>
+  <div class="flow-row" style="margin-top:6pt">
+    <div class="node hand"><b>4 · Threshold</b><span class="tag">keep top-ranked fraction</span></div>
+    <div class="arrow">›</div>
+    <div class="node hand"><b>5 · DBSCAN</b><span class="tag">group survivors into a cluster</span></div>
+    <div class="arrow">›</div>
+    <div class="node blocked"><b>6 · MD</b><span class="tag">does it open? — NOT RUN</span></div>
+  </div>
+  <div class="legend">
+    <span><span class="swatch" style="background:#eef3ff;border-color:#b9c8e8"></span>learned by the network</span>
+    <span><span class="swatch" style="background:#fdf2e6;border-color:#e8cba3"></span>hand-written rule, no learning</span>
+    <span><span class="swatch" style="background:#fbeaea;border-color:#e5b6b6"></span>blocked / not executed</span>
+  </div>
+</div>
+
+<p>
+Read that diagram twice. The word <b>“pocket”</b> first appears in stage 5 — a clustering step. Nothing before it has
+any concept of a pocket as a thing; stage 3 only ever emits a list of numbers, one per residue.
+</p>
+
+<h3>1.2 Status board</h3>
+
+<table class="tight">
+  <tr>
+    <th style="width:26%">Component</th><th style="width:16%">State</th><th>What that means</th>
+  </tr>
+  <tr>
+    <td>GNN model + weights</td>
+    <td><span class="pill p-go">Frozen</span></td>
+    <td>Seeds 42/43/44 recovered; the August handoff reproduces exactly at score, extraction, and consensus level.</td>
+  </tr>
+  <tr>
+    <td>Held-out performance</td>
+    <td><span class="pill p-go">Valid</span></td>
+    <td>AUPRC 0.2513 (95% CI 0.1267–0.3815), AUROC 0.8649, 3 seeds, homology-clean split.</td>
+  </tr>
+  <tr>
+    <td>PCNA candidate pocket</td>
+    <td><span class="pill p-hold">Exploratory</span></td>
+    <td>11 residues agreed by all 3 seeds, 16 by ≥2 of 3. Overlap 0.6792 — passes the original gate, misses our stricter 0.75 target.</td>
+  </tr>
+  <tr>
+    <td>Apo → holo (“does it open?”) signal from the GNN</td>
+    <td><span class="pill p-no">None</span></td>
+    <td>−0.04 at matched residues. The model contributes nothing to the dynamics claim. By design, not by bug.</td>
+  </tr>
+  <tr>
+    <td>Molecular dynamics — old run</td>
+    <td><span class="pill p-no">Void</span></td>
+    <td>1AXC, 25 ns, six disqualifying defects. Cannot be cited in either direction.</td>
+  </tr>
+  <tr>
+    <td>Molecular dynamics — v2 package</td>
+    <td><span class="pill p-hold">Built, not run</span></td>
+    <td>Correct structures, positive control, anti-false-negative gate. Waiting on <code>./md.sh smoke</code>.</td>
+  </tr>
+  <tr>
+    <td>Production MD approval</td>
+    <td><span class="pill p-no">Gate-6 blocked</span></td>
+    <td>Human approval not recorded. Must not be fabricated.</td>
+  </tr>
+  <tr>
+    <td>Historical reproducibility</td>
+    <td><span class="pill p-hold">Partial</span></td>
+    <td>August lineage reproduces. Label manifest, graph manifest, explicit model config, and a durable checkpoint location are still open.</td>
+  </tr>
+  <tr>
+    <td>Cross-method comparison</td>
+    <td><span class="pill p-no">Not allowed</span></td>
+    <td>Our labels differ from PocketMiner / CryptoSite / CryptoBench labels. Numbers are not comparable until we evaluate on their split.</td>
+  </tr>
+</table>
+
+<h3>1.3 The numbers that hold up</h3>
+
+<p>
+These come from the clean split — meaning training and test proteins were separated by sequence similarity
+(<span class="v">homology</span>: shared evolutionary ancestry, which makes two proteins look alike; if it leaks across
+the split, the model can pass the test by recognising a relative rather than by understanding pockets). We clustered at
+30% identity with MMseqs2 and audited for leakage, and it passes.
+</p>
+
+<table>
+  <tr><th>Model variant</th><th class="num-col">Test AUPRC</th><th>95% CI</th><th class="num-col">Test AUROC</th></tr>
+  <tr><td>Geometry only, small model</td><td class="num-col">0.1551</td><td>0.0549–0.2426</td><td class="num-col">0.7626</td></tr>
+  <tr><td>Geometry only, XL model</td><td class="num-col">0.1923</td><td>0.1161–0.2682</td><td class="num-col">0.8325</td></tr>
+  <tr><td>XL with ESM2 features zeroed out</td><td class="num-col">0.1071</td><td>0.0465–0.1773</td><td class="num-col">0.6815</td></tr>
+  <tr><td><b>XL with full ESM2 — our headline</b></td><td class="num-col"><b>0.2513</b></td><td>0.1267–0.3815</td><td class="num-col"><b>0.8649</b></td></tr>
+</table>
+
+<p>
+<span class="v">AUPRC</span> (area under the precision–recall curve) is the honest score here, because pocket residues
+are rare — only about 5–15% of a protein. When positives are that rare, <span class="v">AUROC</span> flatters you:
+it averages over threshold regions nobody would ever use. Quote AUPRC first, always.
+</p>
+
+<p>
+The third row is the uncomfortable one. Turn off <span class="v">ESM2</span> — a protein language model, trained on
+millions of sequences, that hands each residue a 480-number summary of its sequence context — and performance
+collapses from 0.2513 to 0.1071. <b>More than half of what the model knows comes from sequence, not from the 3D
+structure we spent the project building.</b> That is a legitimate result, but it means we describe this as an
+ESM2-augmented predictor, never as “structural learning.”
+</p>
+
+<div class="box stop">
+  <span class="label">Retire this number</span>
+  <p>
+    <b>AUROC 0.8081 / AUPRC 0.3441 across 13 proteins</b> is superseded. Homology leaked between train and held-out
+    sets, so it is optimistic. The “6.2× over baseline” lift belongs to that same dead evaluation. Delete both from
+    slides, posters, and drafts.
+  </p>
+</div>
+
+<h3>1.4 The frozen candidate on PCNA</h3>
+
+<p>
+Run on <b>1W60</b> — the true <span class="v">apo</span> structure of PCNA, meaning unbound: no drug, no partner
+protein, everything closed. (Its opposite is <span class="v">holo</span>, ligand-bound and open.) Three independent
+training seeds, one frozen extraction rule:
+</p>
+
+<table class="tight">
+  <tr><th style="width:22%">Confidence tier</th><th style="width:12%">Count</th><th>Residues (chain A)</th></tr>
+  <tr><td><b>CORE</b> — all 3 seeds</td><td>11</td><td>25, 26, 38, 39, 40, 41, 42, 44, 45, 46, 47</td></tr>
+  <tr><td><b>SUPPORTED</b> — ≥2 of 3</td><td>+5</td><td>27, 43, 232, 233, 234</td></tr>
+  <tr><td><b>UNCERTAIN</b> — 1 of 3</td><td>+4</td><td>231, 250, 251, 252 &nbsp;<i>(fringe only — must never silently redefine the candidate)</i></td></tr>
+</table>
+
+<p>
+Seed-to-seed agreement, measured as <span class="v">Jaccard</span> (the overlap of two sets: how much they share
+divided by everything they cover between them; 1.0 means identical): <b>mean 0.6792, worst pair 0.6316.</b> Verdict on
+record: <i>moderate / exploratory pass</i>. Read that as: the seeds point at the same neighbourhood, and argue about
+where it ends.
+</p>
+
+<h3>1.5 What we found on PCNA versus what is actually there</h3>
+
+<table class="tight">
+  <tr><th>Check</th><th>Result</th></tr>
+  <tr><td>Known drug pocket in holo 8GLA — model’s mean score</td><td>0.868, top-ranked residue #1 of 952 &nbsp;<span class="pill p-info">sanity check only</span></td></tr>
+  <tr><td>Same residues in apo 1W60</td><td>0.907 → <b>difference −0.04</b></td></tr>
+  <tr><td>Best cluster found on apo 1W60</td><td><b>4 residues</b>, 3 of them overlapping the real drug site</td></tr>
+  <tr><td>Clusters found on holo 8GLA (the structure that <i>contains</i> the drug)</td><td><b>0</b></td></tr>
+  <tr><td>Size of the real AOH1996 pocket</td><td><b>28 residues</b>, spanning two chains</td></tr>
+</table>
+
+<p>
+The 8GLA sanity check is not independent validation, because 8GLA was used in fine-tuning — the model has seen it. And
+recovering 3 of 28 residues is a direction to look, not a pocket.
+</p>
+
+<h2 class="newpage"><span class="num">§2</span>What we did wrong: why the GNN is not looking for a location</h2>
+
+<p>
+Four decisions, each reasonable on its own, that together removed “location” from the problem the model was solving.
+None of these is a coding bug. They are all specification mistakes — the code does exactly what it was told.
+</p>
+
+<div class="step-h"><span class="n">Mistake 1</span>We taught it “next to a drug,” not “could become a pocket”</div>
+
+<p>
+A residue gets the label <b>1</b> if its <span class="v">Cα</span> — the central backbone carbon of an amino acid,
+used as that residue’s single position — sits within 6 Å of any heavy atom of the ligand in a deposited structure.
+</p>
+
+<p>
+Now notice what kind of structures those are. A structure only contains a ligand if the ligand is bound. Bound means
+<b>holo</b>. Holo means <b>the pocket is already open and already occupied</b>. So every positive example we ever
+showed the model is a picture of an open, filled site.
+</p>
+
+<div class="box key">
+  <span class="label">The core problem in one sentence</span>
+  <p>
+    A <span class="v">cryptic pocket</span> — a cavity that is closed or invisible in the unbound structure and only
+    opens transiently — is defined by <em>not looking like that</em>. We trained on the answer key from a different
+    exam, then sat the model down in front of a closed apo structure and asked it to find something whose entire
+    definition is “absent from this picture.”
+  </p>
+</div>
+
+<p>
+A second, smaller cost: using Cα only is coarse. A residue whose side chain points away from the drug can still have a
+close Cα and be scored positive; one reaching toward the drug from further back can be missed. Our own limitations
+document estimates the resulting fuzziness at 1–2 residues — which, as §2.2 shows, is the same size as the boundary
+disagreement between our seeds.
+</p>
+
+<div class="step-h"><span class="n">Mistake 2</span>We scored one residue at a time, so a pocket was never an object</div>
+
+<p>
+Here is the entire training objective — the <span class="v">loss function</span>, the formula that measures how wrong
+the model is and therefore the only thing it can ever learn to reduce:
+</p>
+
+<pre>pocket_loss = focal_loss      (one residue, versus its own label)
+            + 0.05 x ranking_loss  (one residue, versus one other residue)
+            + 0.10 x symmetry_loss (one residue, versus its twin on another chain)</pre>
+
+<p>
+Every term looks at a single residue or a pair of residues. Nothing looks at a <b>group</b>. So the model is never
+rewarded for:
+</p>
+
+<ul>
+  <li>putting its high scores on residues that are <b>physically next to each other</b> — no contiguity term;</li>
+  <li>getting the pocket <b>as a set</b> right — no set-level or segmentation loss;</li>
+  <li>saying <b>where</b> the site is — there is no coordinate, centroid, or volume output anywhere in the network.</li>
+</ul>
+
+<p>
+This is the direct, mechanical answer to “why isn’t the GNN looking for a location”: <b>a model can only learn what it
+is scored on, and location was never in the score.</b>
+</p>
+
+<div class="step-h"><span class="n">Mistake 3</span>We attached the location step outside the model, after training</div>
+
+<p>
+So where does our pocket come from? From <code>scripts/independent_extraction_gate.py</code>, which runs after the
+model is finished: take the top-ranked fraction of residues, then run <span class="v">DBSCAN</span> — a density
+clustering algorithm that groups points that sit close together — over their Cα coordinates with a 6 Å radius and a
+minimum of 3 neighbours, and rank the resulting clusters by mean score × √size.
+</p>
+
+<p>
+Every number in that sentence was chosen by a human. The network never saw the clustering, was never optimised through
+it, and receives no <span class="v">gradient</span> — the error signal that flows backwards through a network and
+adjusts its weights — from it. The learned part and the location part are separated by a wall.
+</p>
+
+<div class="box">
+  <span class="label">This explains the 0.6792</span>
+  <p>
+    Three seeds agree on the <b>core</b> because the per-residue signal is genuinely there. They disagree on the
+    <b>edges</b> because nothing in training ever defined an edge. The boundary is not a model weakness we can tune
+    away — it is a question we never asked. Our own robustness audit landed in the same place: the disagreement is
+    “boundary / extraction / calibration,” not model collapse.
+  </p>
+</div>
+
+<div class="step-h"><span class="n">Mistake 4</span>One frozen snapshot in, so no motion out — and we misread our own metric</div>
+
+<p>
+The model sees a single static structure. No trajectory, no thermal jiggling, no time axis. A high score can therefore
+only ever mean “this neighbourhood resembles known binding sites,” never “this will open.”
+</p>
+
+<p>
+For a while a number called <code>disc_score = 0.741</code> looked like evidence that the model <em>could</em> tell
+open from closed. It cannot. Here is what it actually computes:
+</p>
+
+<pre>disc_score = mean(score at holo pocket residues)  0.868
+           - mean(score at ALL apo residues)      0.127
+           = 0.741</pre>
+
+<p>
+That is <b>pocket versus the rest of the protein</b> — foreground against background. It says the model concentrates
+its attention rather than smearing it, which is true and worth having. It says nothing about closed versus open. The
+real closed-versus-open comparison, at the <em>same</em> residues, is <b>0.868 − 0.907 = −0.04</b>: zero, and if
+anything leaning the wrong way.
+</p>
+
+<h3>2.5 What those four mistakes cost us</h3>
+
+<p>
+They compound into a single structural failure. Because the model cannot speak to dynamics (Mistakes 1 and 4), the
+entire “this pocket is cryptic” claim was assigned to <span class="v">molecular dynamics</span> — MD, a physics
+simulation that moves every atom forward in tiny time steps so you can watch the protein breathe. There was no
+fallback and no second source of evidence.
+</p>
+
+<p>
+And then that one load-bearing experiment was mis-designed. Six defects, each independently fatal:
+</p>
+
+<table class="tight">
+  <tr><th style="width:34%">Defect</th><th>Why it kills the result</th></tr>
+  <tr><td>Wrong apo structure (1AXC)</td><td>1AXC is PCNA bound to the p21 peptide. Deleting the peptide and calling it apo means relaxing <em>away from</em> a bound shape, not sampling the true closed state. The real apo is 1W60.</td></tr>
+  <tr><td>No positive control</td><td>The known-open pocket (8GLA) was never simulated, so “nothing opened” is indistinguishable from “our method is blind.”</td></tr>
+  <tr><td>Wrong residues measured</td><td>Analysis targeted arbitrary windows, not the validated drug-site residues.</td></tr>
+  <tr><td>n = 1, about 20–25 ns</td><td>Cryptic opening is a rare event on nanosecond-to-microsecond timescales. One short run essentially cannot catch it.</td></tr>
+  <tr><td>Solvated topology not saved</td><td>The run cannot be re-analysed by anyone, including us.</td></tr>
+  <tr><td>Corrupt analysis</td><td>Fluctuation measured from frame 0 instead of the average position, and no periodic-box correction before alignment — producing a physically impossible 25 Å drift.</td></tr>
+</table>
+
+<p>
+Plus a seventh, structural: the apo and control systems were built from each file’s deposited crystallographic unit —
+2 chains for one, 4 for the other — so we compared <b>two different molecules</b>, and in the apo box the pocket’s
+two-subunit interface did not physically exist.
+</p>
+
+<div class="box key">
+  <span class="label">The sentence to remember</span>
+  <p>
+    <b>A test that could not have produced a positive result cannot produce an interpretable negative.</b> The old MD
+    is <em>void</em>, not negative. “The pocket showed no dynamics” is not a finding we own — it is a measurement we
+    never validly made.
+  </p>
+</div>
+
+<h2 class="newpage"><span class="num">§3</span>Next steps: how to train a GNN that finds a novel pocket</h2>
+
+<p>
+This section is the plan. It has one central idea and six steps. Do the steps in order; each one is useful on its own
+even if the next slips.
+</p>
+
+<div class="box key">
+  <span class="label">The one idea everything else serves</span>
+  <p style="font-size:11pt">
+    <b>Feed the model the closed (apo) structure, and give it the label taken from the open (holo) structure of the
+    same protein.</b>
+  </p>
+  <p>
+    That single change converts the training question from <i>“is this residue touching a drug right now?”</i> into
+    <i>“is this residue part of a site that will open later?”</i> — which is the actual question of cryptic-pocket
+    discovery. Nothing else in this plan matters as much.
+  </p>
+</div>
+
+<div class="step-h"><span class="n">Step 1</span>Build an apo → holo paired dataset</div>
+
+<p>
+Today we train on 43 proteins, all holo, each one isolated. We need <b>pairs</b>: the same protein solved twice, once
+unbound and once with a ligand, structurally aligned so residues correspond one-to-one.
+</p>
+
+<ul>
+  <li><b>Source:</b> <span class="v">CryptoBench</span> — the standard curated benchmark of cryptic sites. Per our own
+      limitations document it covers roughly 1,107 structures with apo–holo backbone shifts of 0.45–22.45 Å (67% of
+      pairs move less than 3 Å). Confirm those figures against the paper before quoting them. That is roughly
+      twenty-five times our current training set.</li>
+  <li><b>Alignment:</b> superpose apo onto holo, then map residue numbering across. Write a test for this mapping —
+      an off-by-one between crystallographic numbering schemes silently shifts every label by one residue, and nothing
+      currently checks it.</li>
+  <li><b>Splits:</b> keep the MMseqs2 30%-identity clustering we already use, and audit for leakage exactly as we do
+      now. Never split by chain; split by structural cluster.</li>
+  <li><b>Keep PCNA out of everything.</b> PCNA is the target, not training data. It stays untouched until final
+      evaluation, or the result is worthless.</li>
+</ul>
+
+<p><b>Deliverable:</b> <code>data/pairs/cryptobench_apo_holo.json</code> plus a mapping test that fails loudly on a numbering shift.</p>
+
+<div class="step-h"><span class="n">Step 2</span>Fix the labels</div>
+
+<table class="tight">
+  <tr><th style="width:20%"></th><th style="width:40%">Now</th><th>Change to</th></tr>
+  <tr><td><b>Distance rule</b></td><td>Cα within 6 Å of ligand</td><td>Any residue <b>heavy atom</b> within 4.5–5 Å of any ligand heavy atom — the literature standard, and it removes the 1–2 residue fuzz</td></tr>
+  <tr><td><b>Which structure</b></td><td>Labels computed on the holo structure and used on the holo structure</td><td>Labels computed on the <b>holo</b> structure and applied to the <b>apo</b> structure via the Step-1 mapping</td></tr>
+  <tr><td><b>Extra channel</b></td><td>none</td><td>A second per-residue target: <b>opening magnitude</b> — how much that residue’s solvent exposure or local packing changes between apo and holo. Now the model can learn <i>degree</i> of crypticity, not just yes/no</td></tr>
+</table>
+
+<p>
+That third row is worth dwelling on. <span class="v">SASA</span> — solvent-accessible surface area, literally how much
+of a residue water can touch — is the cheapest honest proxy for “this site opened.” Computing Δ SASA between the
+aligned apo and holo structures gives a continuous label for free, from data we already have.
+</p>
+
+<div class="step-h"><span class="n">Step 3</span>Put location into the loss</div>
+
+<p>
+Three new terms. Add them one at a time and measure after each — if you add all three at once and the result moves,
+you will not know which one did it.
+</p>
+
+<table class="tight">
+  <tr><th style="width:22%">Term</th><th style="width:33%">What it says</th><th>How to implement</th></tr>
+  <tr>
+    <td><b>Set / overlap loss</b></td>
+    <td>“Get the pocket right <em>as a group</em>, not residue by residue.”</td>
+    <td>A soft Jaccard or Dice loss over the predicted score vector against the true pocket set. Directly optimises the metric we are currently failing (0.6792).</td>
+  </tr>
+  <tr>
+    <td><b>Contiguity term</b></td>
+    <td>“High scores should sit next to other high scores.”</td>
+    <td>Penalise the score difference across every spatial edge already in the graph — a graph-Laplacian smoothness penalty. Cheap: the edges exist. This is what makes isolated high-scoring flyers expensive and coherent blobs cheap.</td>
+  </tr>
+  <tr>
+    <td><b>State-contrast term</b></td>
+    <td>“Score the closed structure’s hidden pocket <em>higher</em> than the same protein’s uninteresting surface, and learn from the apo/holo difference.”</td>
+    <td>Run both members of the pair in one batch; add a margin loss rewarding a positive apo→holo gap at true cryptic residues. This is the term that would have prevented the −0.04.</td>
+  </tr>
+</table>
+
+<p>
+<b>Optional, higher effort:</b> a <b>localisation head</b> — a second output that predicts the pocket centre as an
+actual 3D coordinate, trained against the ligand’s centre of mass. That makes “where” a first-class prediction instead
+of a downstream inference, and it gives you a clean pocket-level error in ångströms.
+</p>
+
+<div class="box do">
+  <span class="label">Keep DBSCAN, but demote it</span>
+  <p>
+    Do not delete the clustering step — keep it as a reporting convenience so results stay comparable to the frozen
+    lineage. But once the contiguity and set losses are in, the network’s output should already <em>be</em> a blob, and
+    DBSCAN should barely change it. If DBSCAN is still doing heavy lifting, the losses are not working yet. That is a
+    useful diagnostic in itself.
+  </p>
+</div>
+
+<div class="step-h"><span class="n">Step 4</span>Measure the right thing</div>
+
+<p>
+Residue-level AUPRC cannot tell you whether you found <em>a pocket</em>. Add pocket-level metrics and report both.
+</p>
+
+<ul>
+  <li><b>DCC</b> — distance from the centre of your predicted pocket to the centre of the true ligand. Standard in
+      binding-site prediction; success is usually counted at ≤ 4 Å.</li>
+  <li><b>DCA</b> — distance from your predicted centre to the nearest ligand atom. More forgiving, also standard.</li>
+  <li><b>Set Jaccard / IoU</b> against the true pocket residue set — the same 0.6792-style number, but against truth
+      instead of against another seed.</li>
+  <li><b>Success@Top-N</b> — in what fraction of proteins does your top-1 (and top-3) ranked cluster hit the real site?
+      This is the number a reviewer actually cares about.</li>
+  <li><b>Seed stability</b> — keep measuring 3-seed Jaccard. It should climb toward 0.75+ as Step 3 lands. If it does
+      not, Step 3 did not work.</li>
+</ul>
+
+<div class="step-h"><span class="n">Step 5</span>Stretch goal — labels that come from motion itself</div>
+
+<p>
+The strongest version of this model trains on labels derived from simulation rather than from crystals: run MD on apo
+structures, detect where cavities transiently open, and use <em>that</em> as the target. This is what PocketMiner
+(Meller et al. 2023, <i>Nature Communications</i>) does, and it is the only approach in the literature where the model
+itself learns dynamics.
+</p>
+
+<p>
+This is expensive and it is not the next thing we do. Note it as the direction, and revisit after Steps 1–4 are
+measured. Realistically it needs a pre-existing MD dataset rather than trajectories we generate ourselves.
+</p>
+
+<div class="step-h"><span class="n">Step 6</span>What it takes to call a pocket “novel”</div>
+
+<p>
+Finding a high-scoring cluster is not a discovery. Before the word <i>novel</i> appears in any document of ours, all
+four of these must hold:
+</p>
+
+<ol>
+  <li><b>It is not a known site.</b> Check overlap against the AOH1996 pocket, the PIP-box front face, and the
+      <span class="v">IDCL</span> — the interdomain connecting loop, a well-known flexible region and major partner
+      interface. Several of our current candidate windows abut known p21/PIP contacts, which is exactly why we have not
+      used the word yet.</li>
+  <li><b>It survives seeds.</b> Present in 3 of 3, not 2 of 3, with the fringe residues reported separately and never
+      quietly folded in.</li>
+  <li><b>It opens in a positive-controlled simulation.</b> The gate must read <code>Interpretable: True</code> before
+      any dynamics claim is made. If it reads <code>False</code>, the answer is “extend sampling,” never “no pocket.”</li>
+  <li><b>An independent method agrees.</b> Fragment or hotspot mapping, a second cryptic-site predictor, or cavity
+      detection run on the trajectory — anything not descended from our own model.</li>
+</ol>
+
+<h3 class="newpage">3.7 The two tracks, and the order to run them</h3>
+
+<p>
+Track A needs a GPU and a human approval; Track B needs a laptop and code review. <b>They do not block each other.</b>
+Start both this week.
+</p>
+
+<table>
+  <tr><th style="width:8%">#</th><th style="width:34%">Action</th><th style="width:20%">Depends on</th><th>Rough effort</th></tr>
+  <tr><td colspan="4" style="background:var(--panel);font-weight:700;font-family:'Segoe UI',Arial,sans-serif;font-size:8.4pt;letter-spacing:.06em">TRACK A — FINISH THE EXPERIMENT WE ALREADY BUILT</td></tr>
+  <tr><td>A1</td><td>Run <code>./md.sh smoke</code> — 0.1 ns on the RTX 4070</td><td>nothing</td><td>under an hour</td></tr>
+  <tr><td>A2</td><td>Control-first validation: 3 × 5 ns on 8GLA, the known-open structure</td><td>A1</td><td>hours</td></tr>
+  <tr><td>A3</td><td>Read the <code>Interpretable:</code> line <em>before</em> any other number</td><td>A2</td><td>minutes — and it is the whole point</td></tr>
+  <tr><td>A4</td><td>Gate-6 human approval, recorded properly in <code>HUMAN_DECISIONS.md</code></td><td>A3</td><td>a conversation. Never fabricate it</td></tr>
+  <tr><td>A5</td><td>Production: 3 × 100 ns on 8GLA and 3 × 100 ns on 1W60 = 600 ns</td><td>A4</td><td>days on one GPU — benchmark in A1 before promising a date</td></tr>
+  <tr><td>A6</td><td>If the gate says <code>Interpretable: False</code>: escalate to cosolvent MD or metadynamics</td><td>A5</td><td>new work — scope it then</td></tr>
+  <tr><td colspan="4" style="background:var(--panel);font-weight:700;font-family:'Segoe UI',Arial,sans-serif;font-size:8.4pt;letter-spacing:.06em">TRACK B — REBUILD THE MODEL SO IT LOOKS FOR LOCATION</td></tr>
+  <tr><td>B1</td><td>Settle the retraining question in writing (see box below)</td><td>nothing</td><td>one afternoon of reading</td></tr>
+  <tr><td>B2</td><td>Build the apo→holo pair dataset + residue-mapping test</td><td>B1</td><td>the real work — days</td></tr>
+  <tr><td>B3</td><td>Switch to heavy-atom labels; add the Δ SASA opening channel</td><td>B2</td><td>hours once B2 exists</td></tr>
+  <tr><td>B4</td><td>Add contiguity loss → measure → set loss → measure → state-contrast → measure</td><td>B3</td><td>one training run each; the model is small</td></tr>
+  <tr><td>B5</td><td>Add pocket-level metrics (DCC, DCA, IoU, Success@Top-N)</td><td>B3</td><td>hours</td></tr>
+  <tr><td>B6</td><td>Evaluate on CryptoBench, with CryptoBench labels, so comparisons become legal</td><td>B4, B5</td><td>days</td></tr>
+  <tr><td>B7</td><td>Re-run PCNA <b>last</b>, once, and freeze whatever it says</td><td>B6</td><td>hours</td></tr>
+</table>
+
+<div class="box stop">
+  <span class="label">B1 — settle this before anything is retrained</span>
+  <p>
+    There is an unresolved contradiction in our own records. The July assessment says a <b>virtual-node batching
+    bug</b> — the whole-protein context node was pooling across every protein in a batch, so protein A’s global summary
+    saw protein B’s residues — makes retraining <b>mandatory</b>, because the frozen checkpoints predate the fix. The
+    August assessment says retraining is <b>not justified</b> — but it is arguing about extraction-policy robustness,
+    a different question, and does not mention the bug at all. The fix is present in current source
+    (<code>cryptic_gnn.py:317-320</code>).
+  </p>
+  <p>
+    <b>Someone needs to check whether the seed 42/43/44 checkpoints were trained before or after that fix, and write
+    the answer down.</b> If before, the frozen candidate inherits the bug and Track A’s result inherits it too.
+  </p>
+</div>
+
+<h2><span class="num">§4</span>What we may and may not say — pin this above the desk</h2>
+
+<table class="tight">
+  <tr><th style="width:50%">Safe to say today</th><th>Not yet</th></tr>
+  <tr>
+    <td>We built an ESM2-augmented GNN that <b>prioritises residues</b>, AUPRC 0.2513 / AUROC 0.8649 on a homology-clean held-out set across 3 seeds.</td>
+    <td>That any PCNA site has been <b>shown to be dynamic or cryptic</b> by simulation.</td>
+  </tr>
+  <tr>
+    <td>It reliably concentrates its signal on the known AOH1996 drug site in holo PCNA.</td>
+    <td>That our candidate windows are <b>novel</b> pockets — some abut known p21/PIP contacts, and the overlap review has not been done.</td>
+  </tr>
+  <tr>
+    <td>Three seeds converge on the same physical candidate core on apo PCNA (11 residues at 3/3).</td>
+    <td>Any <b>druggability</b> or <b>therapeutic</b> claim from computation alone.</td>
+  </tr>
+  <tr>
+    <td>The first MD cycle produced <b>no interpretable result</b>; the causes are characterised and fixed.</td>
+    <td>Any <b>comparison</b> to PocketMiner, CryptoSite, or CryptoBench numbers — different labels, different split.</td>
+  </tr>
+  <tr>
+    <td>Coarse normal-mode analysis is <b>suggestive</b> that the site is more flexible in the ligand-associated state (Δ +0.300).</td>
+    <td>The retired AUROC 0.8081 / AUPRC 0.3441 or the “6.2× baseline” lift.</td>
+  </tr>
+</table>
+
+<h2><span class="num">§5</span>Vocabulary, collected</h2>
+
+<dl class="gloss">
+  <dt>Apo / holo</dt><dd>Unbound and usually closed / ligand-bound and usually open. The same protein, two states.</dd>
+  <dt>Cryptic pocket</dt><dd>A cavity that is closed or absent in the apo structure and opens only transiently. Invisible in exactly the picture you are searching.</dd>
+  <dt>Homotrimer</dt><dd>Three identical chains forming one functional unit — PCNA’s ring. The drug pocket exists only at the interface between two of them, so a single chain is the wrong molecule to study.</dd>
+  <dt>Asymmetric unit vs biological assembly</dt><dd>The minimal repeating piece stored in a crystal file, versus the real functional molecule rebuilt by applying crystal symmetry. Confusing them is what made our old apo and control runs incomparable.</dd>
+  <dt>IDCL / PIP-box</dt><dd>The interdomain connecting loop, a known-flexible region; and the short peptide motif partner proteins use to dock onto PCNA’s front face. Both are known sites — anything overlapping them is not novel.</dd>
+  <dt>Cα (alpha carbon)</dt><dd>The central backbone carbon of an amino acid, used as that residue’s single coordinate. Convenient, and coarser than using every atom.</dd>
+  <dt>ESM2</dt><dd>A protein language model. Supplies 480 of our 520 per-residue input numbers — more than half of the model’s performance comes from it.</dd>
+  <dt>GNN / GATv2</dt><dd>Graph neural network: residues are nodes, spatial contacts are edges, and attention decides which neighbours matter.</dd>
+  <dt>Loss function</dt><dd>The formula measuring how wrong the model is. The only thing a model can learn to reduce — so anything absent from the loss is absent from the model.</dd>
+  <dt>Gradient</dt><dd>The error signal that flows backwards through a network and adjusts its weights. Steps outside the network get none.</dd>
+  <dt>DBSCAN</dt><dd>Density clustering; groups nearby high-scoring residues into a candidate pocket. Ours runs after training, so the model never learns from it.</dd>
+  <dt>Jaccard / IoU</dt><dd>Set overlap: what two sets share, divided by everything they cover together. 1.0 = identical.</dd>
+  <dt>AUROC / AUPRC</dt><dd>Ranking-quality scores. AUPRC is the honest one when positives are rare, which they always are for pocket residues.</dd>
+  <dt>Homology</dt><dd>Shared evolutionary ancestry. If it leaks across a train/test split, the model can pass by recognising a relative rather than by understanding pockets.</dd>
+  <dt>Molecular dynamics (MD)</dt><dd>A physics simulation stepping every atom forward in femtoseconds so you can watch the protein move. The only tool here that can actually see a pocket open.</dd>
+  <dt>RMSD / RMSF</dt><dd>How far the whole structure drifts over time / how much each residue jiggles about its own average position. Low RMSF means rigid.</dd>
+  <dt>SASA</dt><dd>Solvent-accessible surface area — how much of a residue water can touch. Our cheapest proxy for “this site opened.”</dd>
+  <dt>Positive control</dt><dd>Simulating a pocket that is <em>known</em> to be open, to prove the method can detect opening at all. Without it, “nothing opened” is meaningless.</dd>
+  <dt>Enhanced sampling</dt><dd>Metadynamics, accelerated MD, or cosolvent MD — techniques that make rare events happen fast enough to observe. Cosolvent MD adds small organic probe molecules to the water to help pry cryptic sites open.</dd>
+  <dt>DCC / DCA</dt><dd>Distance from your predicted pocket centre to the true ligand centre / to the nearest ligand atom. Pocket-level accuracy, in ångströms.</dd>
+</dl>
+
+<h2><span class="num">§6</span>Where the evidence lives</h2>
+
+<p style="font-size:9.2pt">
+<b>Status and gates:</b> <code>PROJECT_STATUS.md</code>, <code>PROJECT_STATE.md</code> ·
+<b>Honest scope:</b> <code>LIMITATIONS.md</code> ·
+<b>The July post-mortem:</b> <code>GNN_PCNA_Failure_Assessment_2026-07.md</code> ·
+<b>Benchmark and extraction:</b> <code>FINAL_BENCHMARK_ELIGIBILITY_REPORT.md</code>,
+<code>reports/strong_robustness_20260815/RETRAINING_NECESSITY_ASSESSMENT.md</code> ·
+<b>Model and losses:</b> <code>src/models/cryptic_gnn.py</code> (losses at 354–431, virtual node at 317–320) ·
+<b>Labelling rule:</b> <code>src/data_processing/parse_pdb.py:187</code> ·
+<b>Location step:</b> <code>scripts/independent_extraction_gate.py</code> ·
+<b>Splits and results:</b> <code>data/splits/cryptosite_homology30_split.json</code>,
+<code>data/results/clean_split_evaluation.json</code> ·
+<b>MD package:</b> <code>md_validation_4070/</code> ·
+<b>Literature corpus:</b> <code>data/literature/corpus_manifest.json</code> (121 open-access papers) ·
+<b>Full reference list and citations:</b> <code>LITERATURE_REVIEW_AND_POCKET_GAP_2026-08-26.md</code>
+</p>
+
+<p class="foot">
+Check <code>PROJECT_STATUS.md</code> for the live gate state before acting on anything in this document. Where a
+<code>file:line</code> is cited, spot-check it — the repo moves. Numbers here are transcribed from the repo’s own
+reports; the PocketMiner, CryptoSite, and CryptoBench figures are cited from our internal documents and should be
+verified against the source papers before they appear in anything external.
+</p>
+
+</body>
+</html>
